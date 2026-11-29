@@ -1,6 +1,30 @@
 {
- "updated": "2026-11-29 11:25",
+ "updated": "2026-11-30 04:00",
  "items": [
+  {
+   "s": "인사이드비나",
+   "t": "2,000 train passengers switch to buses as landslide cuts Vietnam's main railway",
+   "u": "https://e.vnexpress.net/photo/traffic/2000-train-passengers-switch-to-buses-as-landslide-cuts-vietnams-main-railway-5150257.html",
+   "d": "11월 29일",
+   "ts": "2026-11-29",
+   "care": 16
+  },
+  {
+   "s": "인사이드비나",
+   "t": "Vietnam's top leader predicts 'very large wave' of tourism to Phu Quoc after APEC 2027",
+   "u": "https://e.vnexpress.net/news/news/vietnam-s-top-leader-predicts-very-large-wave-of-tourism-to-phu-quoc-after-apec-2027-5150294.html",
+   "d": "11월 29일",
+   "ts": "2026-11-29",
+   "care": 14
+  },
+  {
+   "s": "인사이드비나",
+   "t": "Developer of Vietnam's largest airport Long Thanh ordered to vouch for every flawed work item",
+   "u": "https://e.vnexpress.net/news/news/traffic/developer-of-vietnam-s-largest-airport-long-thanh-ordered-to-vouch-for-every-flawed-work-item-5150251.html",
+   "d": "11월 29일",
+   "ts": "2026-11-29",
+   "care": 13
+  },
   {
    "s": "인사이드비나",
    "t": "Nearly 1,700 homes underwater as torrential rain lashes central Vietnam",
@@ -35,8 +59,8 @@
   },
   {
    "s": "인사이드비나",
-   "t": "Vietnamese woman travels solo to more than 20 countries",
-   "u": "https://e.vnexpress.net/news/travel/vietnamese-woman-travels-solo-to-more-than-20-countries-5148083.html",
+   "t": "Vietnamese woman travels solo to more than 30 countries",
+   "u": "https://e.vnexpress.net/news/travel/vietnamese-woman-travels-solo-to-more-than-30-countries-5148083.html",
    "d": "11월 28일",
    "ts": "2026-11-28",
    "care": 14
@@ -48,6 +72,22 @@
    "d": "11월 28일",
    "ts": "2026-11-28",
    "care": 13
+  },
+  {
+   "s": "인사이드비나",
+   "t": "Stavian inaugurates 66.5-hectare industrial cluster in Hung Yen",
+   "u": "https://e.vnexpress.net/news/business/stavian-inaugurates-66-5-hectare-industrial-cluster-in-hung-yen-5149749.html",
+   "d": "11월 28일",
+   "ts": "2026-11-28",
+   "care": 12
+  },
+  {
+   "s": "인사이드비나",
+   "t": "Vietnamese woman travels solo to more than 20 countries",
+   "u": "https://e.vnexpress.net/news/travel/vietnamese-woman-travels-solo-to-more-than-20-countries-5148083.html",
+   "d": "11월 28일",
+   "ts": "2026-11-28",
+   "care": 14
   },
   {
    "s": "인사이드비나",
@@ -492,54 +532,6 @@
    "ts": "2026-11-23",
    "care": 17,
    "cat": "문화"
-  },
-  {
-   "s": "인사이드비나",
-   "t": "Vietnam-France-South Korea consortium wins $400M high-speed rail consultancy contract",
-   "u": "https://e.vnexpress.net/news/news/traffic/vietnam-france-south-korea-consortium-wins-400m-high-speed-rail-consultancy-contract-5147727.html",
-   "d": "11월 22일",
-   "ts": "2026-11-22",
-   "care": 17
-  },
-  {
-   "s": "인사이드비나",
-   "t": "Tokyo police arrest 4 Vietnamese men over suspected involvement in fraud ring",
-   "u": "https://e.vnexpress.net/news/news/crime/tokyo-police-arrest-4-vietnamese-men-over-suspected-involvement-in-fraud-ring-5147665.html",
-   "d": "11월 22일",
-   "ts": "2026-11-22",
-   "care": 13
-  },
-  {
-   "s": "인사이드비나",
-   "t": "Foreign investors' net selling on HCMC bourse surpasses 2025 record",
-   "u": "https://e.vnexpress.net/news/business/markets/foreign-investors-net-selling-on-hcmc-bourse-surpasses-2025-record-5147703.html",
-   "d": "11월 22일",
-   "ts": "2026-11-22",
-   "care": 13
-  },
-  {
-   "s": "인사이드비나",
-   "t": "Shrimp exports top $4.2B in 10 months",
-   "u": "https://e.vnexpress.net/news/business/economy/shrimp-exports-top-4-2b-in-10-months-5147691.html",
-   "d": "11월 22일",
-   "ts": "2026-11-22",
-   "care": 13
-  },
-  {
-   "s": "인사이드비나",
-   "t": "Where most international students study in the US",
-   "u": "https://e.vnexpress.net/news/news/education/where-most-international-students-study-in-the-us-5147564.html",
-   "d": "11월 22일",
-   "ts": "2026-11-22",
-   "care": 10
-  },
-  {
-   "s": "인사이드비나",
-   "t": "한국고속철팀 '프랑스 회사 품는 전략'...K-역사상 최대 해외철도 수주 \"베트남 고속철 첫 단추 5600억원 수주 어떻게 따냈나\" [한-베 정책 뜯어보기]",
-   "u": "http://www.vietnamkoreatimes.com/news/articleView.html?idxno=1957",
-   "d": "11월 22일",
-   "ts": "2026-11-22",
-   "care": 14
   }
  ]
 }
