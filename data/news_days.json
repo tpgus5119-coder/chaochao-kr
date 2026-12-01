@@ -234,7 +234,236 @@
     ],
     "extra": []
    },
-   "n": 31
+   "n": 33
+  },
+  {
+   "ts": "2026-11-30",
+   "day": "Nno=44624",
+   "track": "news",
+   "theme": "하늘 택시",
+   "title": "베트남 꽝닌, 내년 중반 ‘플라잉택시’ 시험비행 추진…FPT·日스카이드라이브 제안",
+   "u": "https://www.insidevina.com/news/articleView.html?idxno=44624",
+   "cat": "경제",
+   "intro": "베트남 꽝닌이 내년에 플라잉 택시 시험비행을 추진합니다. 관광과 재난 대응, 물품 운송에 활용할 계획입니다.",
+   "words": [
+    {
+     "vi": "xe taxi",
+     "ko": "택시",
+     "kr_read": "쌔 딱 씨",
+     "emoji": "🚕",
+     "en": "a yellow taxi cab driving on a road",
+     "tones": [
+      {
+       "syl": "xe",
+       "name": "ngang",
+       "ko": "평평하게 그대로",
+       "shape": "—"
+      },
+      {
+       "syl": "taxi",
+       "name": "ngang",
+       "ko": "평평하게 그대로",
+       "shape": "—"
+      }
+     ],
+     "img": "n-xe-taxi.webp"
+    },
+    {
+     "vi": "máy bay",
+     "ko": "비행기",
+     "kr_read": "마이 바이",
+     "emoji": "✈️",
+     "en": "a passenger airplane flying in the blue sky",
+     "tones": [
+      {
+       "syl": "máy",
+       "name": "sắc",
+       "ko": "짧게 올라감",
+       "shape": "／"
+      },
+      {
+       "syl": "bay",
+       "name": "ngang",
+       "ko": "평평하게 그대로",
+       "shape": "—"
+      }
+     ],
+     "img": "n-may-bay.webp"
+    },
+    {
+     "vi": "thử",
+     "ko": "시험하다, 시도하다",
+     "kr_read": "트",
+     "emoji": "",
+     "en": "",
+     "tones": [
+      {
+       "syl": "thử",
+       "name": "hỏi",
+       "ko": "내렸다 올림",
+       "shape": "∨"
+      }
+     ]
+    },
+    {
+     "vi": "an toàn",
+     "ko": "안전하다",
+     "kr_read": "안 또안",
+     "emoji": "🛡️",
+     "en": "a green safety shield symbol",
+     "tones": [
+      {
+       "syl": "an",
+       "name": "ngang",
+       "ko": "평평하게 그대로",
+       "shape": "—"
+      },
+      {
+       "syl": "toàn",
+       "name": "huyền",
+       "ko": "낮게 내려감",
+       "shape": "＼"
+      }
+     ],
+     "img": "n-an-toan.webp"
+    },
+    {
+     "vi": "trời",
+     "ko": "하늘",
+     "kr_read": "쩌이",
+     "emoji": "🌤️",
+     "en": "a bright blue sky with light clouds",
+     "tones": [
+      {
+       "syl": "trời",
+       "name": "huyền",
+       "ko": "낮게 내려감",
+       "shape": "＼"
+      }
+     ],
+     "img": "n-troi.webp"
+    },
+    {
+     "vi": "bay",
+     "ko": "날다",
+     "kr_read": "바이",
+     "emoji": "🕊️",
+     "en": "a white bird flying high in the blue sky",
+     "tones": [
+      {
+       "syl": "bay",
+       "name": "ngang",
+       "ko": "평평하게 그대로",
+       "shape": "—"
+      }
+     ],
+     "img": "n-bay.webp"
+    }
+   ],
+   "dialog": {
+    "title": "하늘 택시",
+    "emoji": "📰",
+    "lines": [
+     {
+      "vi": "Xe taxi này có an toàn không?",
+      "ko": "이 택시는 안전한가요?",
+      "kr_read": "쌔 딱 씨 나이 꼬 안 또안 콩",
+      "who": "A",
+      "tones": [
+       {
+        "syl": "Xe",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "taxi",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "này",
+        "name": "huyền",
+        "ko": "낮게 내려감",
+        "shape": "＼"
+       },
+       {
+        "syl": "có",
+        "name": "sắc",
+        "ko": "짧게 올라감",
+        "shape": "／"
+       },
+       {
+        "syl": "an",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "toàn",
+        "name": "huyền",
+        "ko": "낮게 내려감",
+        "shape": "＼"
+       },
+       {
+        "syl": "không?",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       }
+      ],
+      "gloss": []
+     },
+     {
+      "vi": "An toàn lắm, bạn yên tâm.",
+      "ko": "매우 안전해요, 안심하세요.",
+      "kr_read": "안 또안 람 반 이엔 떰",
+      "who": "B",
+      "tones": [
+       {
+        "syl": "An",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "toàn",
+        "name": "huyền",
+        "ko": "낮게 내려감",
+        "shape": "＼"
+       },
+       {
+        "syl": "lắm,",
+        "name": "sắc",
+        "ko": "짧게 올라감",
+        "shape": "／"
+       },
+       {
+        "syl": "bạn",
+        "name": "nặng",
+        "ko": "짧고 무겁게",
+        "shape": "↓"
+       },
+       {
+        "syl": "yên",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "tâm.",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       }
+      ],
+      "gloss": []
+     }
+    ],
+    "extra": []
+   },
+   "n": 32
   },
   {
    "ts": "2026-11-30",
@@ -481,7 +710,7 @@
     ],
     "extra": []
    },
-   "n": 30
+   "n": 31
   },
   {
    "ts": "2026-11-30",
@@ -729,7 +958,7 @@
     ],
     "extra": []
    },
-   "n": 29
+   "n": 30
   },
   {
    "ts": "2026-11-30",
@@ -979,6 +1208,224 @@
         "name": "ngang",
         "ko": "평평하게 그대로",
         "shape": "—"
+       }
+      ],
+      "gloss": []
+     }
+    ],
+    "extra": []
+   },
+   "n": 29
+  },
+  {
+   "ts": "2026-11-30",
+   "day": "Nno=44619",
+   "track": "news",
+   "theme": "미국 관세",
+   "title": "‘美관세 35% 직면’ 베트남 총리 “무역협상 마무리 단계…실제 세율 훨씬 낮을 것”",
+   "u": "https://www.insidevina.com/news/articleView.html?idxno=44619",
+   "cat": "정치",
+   "intro": "미국의 높은 관세 부과 예고에 대해 베트남은 협상을 통해 낮출 것이라 밝혔습니다.",
+   "words": [
+    {
+     "vi": "thuế",
+     "ko": "관세/세금",
+     "kr_read": "투에",
+     "emoji": "📜",
+     "en": "a tax document with a seal",
+     "tones": [
+      {
+       "syl": "thuế",
+       "name": "sắc",
+       "ko": "짧게 올라감",
+       "shape": "／"
+      }
+     ],
+     "img": "n-thue.webp"
+    },
+    {
+     "vi": "xuất khẩu",
+     "ko": "수출하다",
+     "kr_read": "쑤엇 커우",
+     "emoji": "🚢",
+     "en": "a cargo container ship",
+     "tones": [
+      {
+       "syl": "xuất",
+       "name": "sắc",
+       "ko": "짧게 올라감",
+       "shape": "／"
+      },
+      {
+       "syl": "khẩu",
+       "name": "hỏi",
+       "ko": "내렸다 올림",
+       "shape": "∨"
+      }
+     ],
+     "img": "n-xuat-khau.webp"
+    },
+    {
+     "vi": "nước Mỹ",
+     "ko": "미국",
+     "kr_read": "느억 미",
+     "emoji": "🇺🇸",
+     "en": "the American flag waving",
+     "tones": [
+      {
+       "syl": "nước",
+       "name": "sắc",
+       "ko": "짧게 올라감",
+       "shape": "／"
+      },
+      {
+       "syl": "Mỹ",
+       "name": "ngã",
+       "ko": "끊었다 올림",
+       "shape": "∿"
+      }
+     ],
+     "img": "n-nuoc-my.webp"
+    },
+    {
+     "vi": "đàm phán",
+     "ko": "협상하다",
+     "kr_read": "담 판",
+     "emoji": "🤝",
+     "en": "two business people shaking hands",
+     "tones": [
+      {
+       "syl": "đàm",
+       "name": "huyền",
+       "ko": "낮게 내려감",
+       "shape": "＼"
+      },
+      {
+       "syl": "phán",
+       "name": "sắc",
+       "ko": "짧게 올라감",
+       "shape": "／"
+      }
+     ],
+     "img": "n-dam-phan.webp"
+    },
+    {
+     "vi": "hàng hóa",
+     "ko": "상품/화물",
+     "kr_read": "항 호아",
+     "emoji": "📦",
+     "en": "cardboard boxes stacked",
+     "tones": [
+      {
+       "syl": "hàng",
+       "name": "huyền",
+       "ko": "낮게 내려감",
+       "shape": "＼"
+      },
+      {
+       "syl": "hóa",
+       "name": "sắc",
+       "ko": "짧게 올라감",
+       "shape": "／"
+      }
+     ],
+     "img": "n-hang-hoa.webp"
+    },
+    {
+     "vi": "giá",
+     "ko": "가격/세율",
+     "kr_read": "자",
+     "emoji": "🏷️",
+     "en": "a price tag on a product",
+     "tones": [
+      {
+       "syl": "giá",
+       "name": "sắc",
+       "ko": "짧게 올라감",
+       "shape": "／"
+      }
+     ],
+     "img": "n-gia.webp"
+    }
+   ],
+   "dialog": {
+    "title": "미국 관세",
+    "emoji": "📰",
+    "lines": [
+     {
+      "vi": "Thuế cao quá phải không?",
+      "ko": "관세가 너무 높은가요?",
+      "kr_read": "투에 까오 꽈 파이 콩",
+      "who": "A",
+      "tones": [
+       {
+        "syl": "Thuế",
+        "name": "sắc",
+        "ko": "짧게 올라감",
+        "shape": "／"
+       },
+       {
+        "syl": "cao",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "quá",
+        "name": "sắc",
+        "ko": "짧게 올라감",
+        "shape": "／"
+       },
+       {
+        "syl": "phải",
+        "name": "hỏi",
+        "ko": "내렸다 올림",
+        "shape": "∨"
+       },
+       {
+        "syl": "không?",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       }
+      ],
+      "gloss": []
+     },
+     {
+      "vi": "Đừng lo, sắp giảm rồi.",
+      "ko": "걱정 마세요, 곧 내릴 거예요.",
+      "kr_read": "등 로 쌉 잠 조이",
+      "who": "B",
+      "tones": [
+       {
+        "syl": "Đừng",
+        "name": "huyền",
+        "ko": "낮게 내려감",
+        "shape": "＼"
+       },
+       {
+        "syl": "lo,",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "sắp",
+        "name": "sắc",
+        "ko": "짧게 올라감",
+        "shape": "／"
+       },
+       {
+        "syl": "giảm",
+        "name": "hỏi",
+        "ko": "내렸다 올림",
+        "shape": "∨"
+       },
+       {
+        "syl": "rồi.",
+        "name": "huyền",
+        "ko": "낮게 내려감",
+        "shape": "＼"
        }
       ],
       "gloss": []
@@ -7505,5 +7952,5 @@
    "n": 1
   }
  ],
- "updated": "2026-12-01 09:08"
+ "updated": "2026-12-01 19:10"
 }
