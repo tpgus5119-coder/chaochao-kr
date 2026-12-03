@@ -1,6 +1,990 @@
 {
  "days": [
   {
+   "ts": "2026-12-03",
+   "day": "Nno=44652",
+   "track": "news",
+   "theme": "휴일과 수당",
+   "title": "베트남, 2027년 신정 사흘간 연휴…연간 공휴일 11→13일",
+   "u": "https://www.insidevina.com/news/articleView.html?idxno=44652",
+   "cat": "정치",
+   "intro": "베트남의 연간 공휴일이 11일에서 13일로 늘어납니다. 휴일에 일하면 최소 300%의 수당을 받습니다.",
+   "words": [
+    {
+     "vi": "ngày nghỉ",
+     "ko": "휴일",
+     "kr_read": "응아이 응이",
+     "emoji": "📅",
+     "en": "a desk calendar with marked days",
+     "tones": [
+      {
+       "syl": "ngày",
+       "name": "huyền",
+       "ko": "낮게 내려감",
+       "shape": "＼"
+      },
+      {
+       "syl": "nghỉ",
+       "name": "hỏi",
+       "ko": "내렸다 올림",
+       "shape": "∨"
+      }
+     ],
+     "img": "n-ngay-nghi.webp"
+    },
+    {
+     "vi": "ngày lễ",
+     "ko": "공휴일",
+     "kr_read": "응아이 레",
+     "emoji": "🎈",
+     "en": "red balloons floating in the air",
+     "tones": [
+      {
+       "syl": "ngày",
+       "name": "huyền",
+       "ko": "낮게 내려감",
+       "shape": "＼"
+      },
+      {
+       "syl": "lễ",
+       "name": "ngã",
+       "ko": "끊었다 올림",
+       "shape": "∿"
+      }
+     ],
+     "img": "n-ngay-le.webp"
+    },
+    {
+     "vi": "làm việc",
+     "ko": "일하다",
+     "kr_read": "람 비엑",
+     "emoji": "🧑‍💻",
+     "en": "a person working at a computer",
+     "tones": [
+      {
+       "syl": "làm",
+       "name": "huyền",
+       "ko": "낮게 내려감",
+       "shape": "＼"
+      },
+      {
+       "syl": "việc",
+       "name": "nặng",
+       "ko": "짧고 무겁게",
+       "shape": "↓"
+      }
+     ],
+     "img": "n-lam-viec.webp"
+    },
+    {
+     "vi": "làm thêm",
+     "ko": "초과 근무하다",
+     "kr_read": "람 템",
+     "emoji": "⏰",
+     "en": "a clock showing midnight hour",
+     "tones": [
+      {
+       "syl": "làm",
+       "name": "huyền",
+       "ko": "낮게 내려감",
+       "shape": "＼"
+      },
+      {
+       "syl": "thêm",
+       "name": "ngang",
+       "ko": "평평하게 그대로",
+       "shape": "—"
+      }
+     ],
+     "img": "n-lam-them.webp"
+    },
+    {
+     "vi": "ban đêm",
+     "ko": "야간",
+     "kr_read": "반 뎀",
+     "emoji": "🌙",
+     "en": "a dark night sky with moon",
+     "tones": [
+      {
+       "syl": "ban",
+       "name": "ngang",
+       "ko": "평평하게 그대로",
+       "shape": "—"
+      },
+      {
+       "syl": "đêm",
+       "name": "ngang",
+       "ko": "평평하게 그대로",
+       "shape": "—"
+      }
+     ],
+     "img": "n-ban-dem.webp"
+    },
+    {
+     "vi": "tiền lương",
+     "ko": "급여",
+     "kr_read": "띠엔 르엉",
+     "emoji": "💵",
+     "en": "a stack of cash paper money",
+     "tones": [
+      {
+       "syl": "tiền",
+       "name": "huyền",
+       "ko": "낮게 내려감",
+       "shape": "＼"
+      },
+      {
+       "syl": "lương",
+       "name": "ngang",
+       "ko": "평평하게 그대로",
+       "shape": "—"
+      }
+     ],
+     "img": "n-tien-luong.webp"
+    }
+   ],
+   "dialog": {
+    "title": "휴일과 수당",
+    "emoji": "📰",
+    "lines": [
+     {
+      "vi": "Ngày lễ công ty có làm việc không?",
+      "ko": "공휴일에 회사가 일하나요?",
+      "kr_read": "응아이 레 꽁 띠 꼬 람 비엑 콩",
+      "who": "A",
+      "tones": [
+       {
+        "syl": "Ngày",
+        "name": "huyền",
+        "ko": "낮게 내려감",
+        "shape": "＼"
+       },
+       {
+        "syl": "lễ",
+        "name": "ngã",
+        "ko": "끊었다 올림",
+        "shape": "∿"
+       },
+       {
+        "syl": "công",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "ty",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "có",
+        "name": "sắc",
+        "ko": "짧게 올라감",
+        "shape": "／"
+       },
+       {
+        "syl": "làm",
+        "name": "huyền",
+        "ko": "낮게 내려감",
+        "shape": "＼"
+       },
+       {
+        "syl": "việc",
+        "name": "nặng",
+        "ko": "짧고 무겁게",
+        "shape": "↓"
+       },
+       {
+        "syl": "không?",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       }
+      ],
+      "gloss": []
+     },
+     {
+      "vi": "Không, ngày lễ được nghỉ.",
+      "ko": "아니요, 공휴일은 십니다.",
+      "kr_read": "콩 응아이 레 드억 응이",
+      "who": "B",
+      "tones": [
+       {
+        "syl": "Không,",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "ngày",
+        "name": "huyền",
+        "ko": "낮게 내려감",
+        "shape": "＼"
+       },
+       {
+        "syl": "lễ",
+        "name": "ngã",
+        "ko": "끊었다 올림",
+        "shape": "∿"
+       },
+       {
+        "syl": "được",
+        "name": "nặng",
+        "ko": "짧고 무겁게",
+        "shape": "↓"
+       },
+       {
+        "syl": "nghỉ.",
+        "name": "hỏi",
+        "ko": "내렸다 올림",
+        "shape": "∨"
+       }
+      ],
+      "gloss": []
+     }
+    ],
+    "extra": []
+   },
+   "n": 29
+  },
+  {
+   "ts": "2026-12-03",
+   "day": "Nno=44662",
+   "track": "news",
+   "theme": "외국인 투자",
+   "title": "베트남, 11월까지 ‘외자유치’ 581억 달러 돌파 전년동기比 72.5%↑…집행액은 지난 5년간 최대",
+   "u": "https://www.insidevina.com/news/articleView.html?idxno=44662",
+   "cat": "경제",
+   "intro": "베트남의 올해 외국인 투자가 크게 늘었습니다. 가공·제조업 분야의 투자 비중이 가장 높습니다.",
+   "words": [
+    {
+     "vi": "đầu tư",
+     "ko": "투자",
+     "kr_read": "더우 뜨",
+     "emoji": "📈",
+     "en": "a rising financial line chart",
+     "tones": [
+      {
+       "syl": "đầu",
+       "name": "huyền",
+       "ko": "낮게 내려감",
+       "shape": "＼"
+      },
+      {
+       "syl": "tư",
+       "name": "ngang",
+       "ko": "평평하게 그대로",
+       "shape": "—"
+      }
+     ],
+     "img": "n-dau-tu.webp"
+    },
+    {
+     "vi": "dự án",
+     "ko": "프로젝트",
+     "kr_read": "즈 안",
+     "emoji": "📋",
+     "en": "a clipboard with a project checklist document",
+     "tones": [
+      {
+       "syl": "dự",
+       "name": "nặng",
+       "ko": "짧고 무겁게",
+       "shape": "↓"
+      },
+      {
+       "syl": "án",
+       "name": "sắc",
+       "ko": "짧게 올라감",
+       "shape": "／"
+      }
+     ],
+     "img": "n-du-an.webp"
+    },
+    {
+     "vi": "tăng",
+     "ko": "증가하다, 오르다",
+     "kr_read": "땅",
+     "emoji": "⬆️",
+     "en": "a green arrow pointing upwards",
+     "tones": [
+      {
+       "syl": "tăng",
+       "name": "ngang",
+       "ko": "평평하게 그대로",
+       "shape": "—"
+      }
+     ],
+     "img": "n-tang.webp"
+    },
+    {
+     "vi": "công ty",
+     "ko": "회사",
+     "kr_read": "꽁 띠",
+     "emoji": "🏢",
+     "en": "a modern company office building",
+     "tones": [
+      {
+       "syl": "công",
+       "name": "ngang",
+       "ko": "평평하게 그대로",
+       "shape": "—"
+      },
+      {
+       "syl": "ty",
+       "name": "ngang",
+       "ko": "평평하게 그대로",
+       "shape": "—"
+      }
+     ],
+     "img": "n-cong-ty.webp"
+    },
+    {
+     "vi": "nhà máy",
+     "ko": "공장",
+     "kr_read": "냐 마이",
+     "emoji": "🏭",
+     "en": "a modern factory building",
+     "tones": [
+      {
+       "syl": "nhà",
+       "name": "huyền",
+       "ko": "낮게 내려감",
+       "shape": "＼"
+      },
+      {
+       "syl": "máy",
+       "name": "sắc",
+       "ko": "짧게 올라감",
+       "shape": "／"
+      }
+     ],
+     "img": "n-nha-may.webp"
+    },
+    {
+     "vi": "sản xuất",
+     "ko": "생산하다",
+     "kr_read": "싼 쑤엇",
+     "emoji": "⚙️",
+     "en": "a factory conveyor belt assembling goods",
+     "tones": [
+      {
+       "syl": "sản",
+       "name": "hỏi",
+       "ko": "내렸다 올림",
+       "shape": "∨"
+      },
+      {
+       "syl": "xuất",
+       "name": "sắc",
+       "ko": "짧게 올라감",
+       "shape": "／"
+      }
+     ],
+     "img": "n-san-xuat.webp"
+    }
+   ],
+   "dialog": {
+    "title": "외국인 투자",
+    "emoji": "📰",
+    "lines": [
+     {
+      "vi": "Công ty có nhiều dự án mới không?",
+      "ko": "회사에 새 프로젝트가 많아요?",
+      "kr_read": "꽁 띠 꼬 니에우 즈 안 머이 콩",
+      "who": "A",
+      "tones": [
+       {
+        "syl": "Công",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "ty",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "có",
+        "name": "sắc",
+        "ko": "짧게 올라감",
+        "shape": "／"
+       },
+       {
+        "syl": "nhiều",
+        "name": "huyền",
+        "ko": "낮게 내려감",
+        "shape": "＼"
+       },
+       {
+        "syl": "dự",
+        "name": "nặng",
+        "ko": "짧고 무겁게",
+        "shape": "↓"
+       },
+       {
+        "syl": "án",
+        "name": "sắc",
+        "ko": "짧게 올라감",
+        "shape": "／"
+       },
+       {
+        "syl": "mới",
+        "name": "sắc",
+        "ko": "짧게 올라감",
+        "shape": "／"
+       },
+       {
+        "syl": "không?",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       }
+      ],
+      "gloss": []
+     },
+     {
+      "vi": "Có, năm nay đầu tư tăng nhiều.",
+      "ko": "네, 올해 투자가 많이 늘었어요.",
+      "kr_read": "꼬 남 나이 더우 뜨 땅 니에우",
+      "who": "B",
+      "tones": [
+       {
+        "syl": "Có,",
+        "name": "sắc",
+        "ko": "짧게 올라감",
+        "shape": "／"
+       },
+       {
+        "syl": "năm",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "nay",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "đầu",
+        "name": "huyền",
+        "ko": "낮게 내려감",
+        "shape": "＼"
+       },
+       {
+        "syl": "tư",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "tăng",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "nhiều.",
+        "name": "huyền",
+        "ko": "낮게 내려감",
+        "shape": "＼"
+       }
+      ],
+      "gloss": []
+     }
+    ],
+    "extra": []
+   },
+   "n": 28
+  },
+  {
+   "ts": "2026-12-03",
+   "day": "Nno=44651",
+   "track": "news",
+   "theme": "상여금과 월급",
+   "title": "베트남, 내년 뗏(설) 상여금 최고액은 18.4억 동…호치민시 외국계 기업 재직자",
+   "u": "https://www.insidevina.com/news/articleView.html?idxno=44651",
+   "cat": "경제",
+   "intro": "내년 베트남의 뗏(설) 상여금은 평균 900만 동에 이를 전망입니다. 호치민시의 한 외국계 기업 직원이 18억 동이 넘는 최고액을 받습니다.",
+   "words": [
+    {
+     "vi": "lương",
+     "ko": "월급",
+     "kr_read": "르엉",
+     "emoji": "💵",
+     "en": "a stack of paper money",
+     "tones": [
+      {
+       "syl": "lương",
+       "name": "ngang",
+       "ko": "평평하게 그대로",
+       "shape": "—"
+      }
+     ],
+     "img": "n-luong.webp"
+    },
+    {
+     "vi": "nhân viên",
+     "ko": "직원",
+     "kr_read": "년 비엔",
+     "emoji": "👨‍💼",
+     "en": "an office worker in a suit",
+     "tones": [
+      {
+       "syl": "nhân",
+       "name": "ngang",
+       "ko": "평평하게 그대로",
+       "shape": "—"
+      },
+      {
+       "syl": "viên",
+       "name": "ngang",
+       "ko": "평평하게 그대로",
+       "shape": "—"
+      }
+     ],
+     "img": "n-nhan-vien.webp"
+    },
+    {
+     "vi": "năm",
+     "ko": "해",
+     "kr_read": "남",
+     "emoji": "",
+     "en": "",
+     "tones": [
+      {
+       "syl": "năm",
+       "name": "ngang",
+       "ko": "평평하게 그대로",
+       "shape": "—"
+      }
+     ]
+    },
+    {
+     "vi": "tháng",
+     "ko": "달",
+     "kr_read": "탕",
+     "emoji": "📅",
+     "en": "a wall calendar showing a month",
+     "tones": [
+      {
+       "syl": "tháng",
+       "name": "sắc",
+       "ko": "짧게 올라감",
+       "shape": "／"
+      }
+     ],
+     "img": "n-thang.webp"
+    },
+    {
+     "vi": "tết",
+     "ko": "설",
+     "kr_read": "뗏",
+     "emoji": "🌸",
+     "en": "a branch of peach blossoms",
+     "tones": [
+      {
+       "syl": "tết",
+       "name": "sắc",
+       "ko": "짧게 올라감",
+       "shape": "／"
+      }
+     ],
+     "img": "n-tet.webp"
+    },
+    {
+     "vi": "tiền",
+     "ko": "돈",
+     "kr_read": "띠엔",
+     "emoji": "💰",
+     "en": "a bag of money",
+     "tones": [
+      {
+       "syl": "tiền",
+       "name": "huyền",
+       "ko": "낮게 내려감",
+       "shape": "＼"
+      }
+     ],
+     "img": "n-tien.webp"
+    }
+   ],
+   "dialog": {
+    "title": "상여금과 월급",
+    "emoji": "📰",
+    "lines": [
+     {
+      "vi": "Bao giờ công ty trả lương tháng này?",
+      "ko": "회사는 언제 이번 달 월급을 주나요?",
+      "kr_read": "바오 저 꽁 띠 짜 르엉 탕 나이",
+      "who": "A",
+      "tones": [
+       {
+        "syl": "Bao",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "giờ",
+        "name": "huyền",
+        "ko": "낮게 내려감",
+        "shape": "＼"
+       },
+       {
+        "syl": "công",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "ty",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "trả",
+        "name": "hỏi",
+        "ko": "내렸다 올림",
+        "shape": "∨"
+       },
+       {
+        "syl": "lương",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "tháng",
+        "name": "sắc",
+        "ko": "짧게 올라감",
+        "shape": "／"
+       },
+       {
+        "syl": "này?",
+        "name": "huyền",
+        "ko": "낮게 내려감",
+        "shape": "＼"
+       }
+      ],
+      "gloss": []
+     },
+     {
+      "vi": "Công ty trả lương vào cuối tháng.",
+      "ko": "회사는 월말에 월급을 줍니다.",
+      "kr_read": "꽁 띠 짜 르엉 바오 꾸오이 탕",
+      "who": "B",
+      "tones": [
+       {
+        "syl": "Công",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "ty",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "trả",
+        "name": "hỏi",
+        "ko": "내렸다 올림",
+        "shape": "∨"
+       },
+       {
+        "syl": "lương",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "vào",
+        "name": "huyền",
+        "ko": "낮게 내려감",
+        "shape": "＼"
+       },
+       {
+        "syl": "cuối",
+        "name": "sắc",
+        "ko": "짧게 올라감",
+        "shape": "／"
+       },
+       {
+        "syl": "tháng.",
+        "name": "sắc",
+        "ko": "짧게 올라감",
+        "shape": "／"
+       }
+      ],
+      "gloss": []
+     }
+    ],
+    "extra": []
+   },
+   "n": 27
+  },
+  {
+   "ts": "2026-12-03",
+   "day": "Nno=44657",
+   "track": "news",
+   "theme": "달러 환율",
+   "title": "베트남, 은행권 달러 환율 ‘사상 최고치’ 경신…비엣틴은행 매도가 2만6,555동 전일比 165동↑",
+   "u": "https://www.insidevina.com/news/articleView.html?idxno=44657",
+   "cat": "경제",
+   "intro": "베트남 은행권 달러 환율이 사상 최고치를 경신했습니다. 중앙은행은 유연하게 대응해 시장을 안정시킬 방침입니다.",
+   "words": [
+    {
+     "vi": "ngân hàng",
+     "ko": "은행",
+     "kr_read": "응언 항",
+     "emoji": "🏦",
+     "en": "a modern bank building",
+     "tones": [
+      {
+       "syl": "ngân",
+       "name": "ngang",
+       "ko": "평평하게 그대로",
+       "shape": "—"
+      },
+      {
+       "syl": "hàng",
+       "name": "huyền",
+       "ko": "낮게 내려감",
+       "shape": "＼"
+      }
+     ],
+     "img": "n-ngan-hang.webp"
+    },
+    {
+     "vi": "đô la",
+     "ko": "달러",
+     "kr_read": "도 라",
+     "emoji": "💵",
+     "en": "a US dollar bill",
+     "tones": [
+      {
+       "syl": "đô",
+       "name": "ngang",
+       "ko": "평평하게 그대로",
+       "shape": "—"
+      },
+      {
+       "syl": "la",
+       "name": "ngang",
+       "ko": "평평하게 그대로",
+       "shape": "—"
+      }
+     ],
+     "img": "n-do-la.webp"
+    },
+    {
+     "vi": "tỷ giá",
+     "ko": "환율",
+     "kr_read": "띠 자",
+     "emoji": "📈",
+     "en": "a financial chart with an upward trend line",
+     "tones": [
+      {
+       "syl": "tỷ",
+       "name": "hỏi",
+       "ko": "내렸다 올림",
+       "shape": "∨"
+      },
+      {
+       "syl": "giá",
+       "name": "sắc",
+       "ko": "짧게 올라감",
+       "shape": "／"
+      }
+     ],
+     "img": "n-ty-gia.webp"
+    },
+    {
+     "vi": "đổi tiền",
+     "ko": "환전하다",
+     "kr_read": "도이 띠엔",
+     "emoji": "💱",
+     "en": "hands exchanging bank notes",
+     "tones": [
+      {
+       "syl": "đổi",
+       "name": "hỏi",
+       "ko": "내렸다 올림",
+       "shape": "∨"
+      },
+      {
+       "syl": "tiền",
+       "name": "huyền",
+       "ko": "낮게 내려감",
+       "shape": "＼"
+      }
+     ],
+     "img": "n-doi-tien.webp"
+    },
+    {
+     "vi": "cao",
+     "ko": "높다",
+     "kr_read": "까오",
+     "emoji": "",
+     "en": "",
+     "tones": [
+      {
+       "syl": "cao",
+       "name": "ngang",
+       "ko": "평평하게 그대로",
+       "shape": "—"
+      }
+     ]
+    },
+    {
+     "vi": "thị trường",
+     "ko": "시장",
+     "kr_read": "티 쯔엉",
+     "emoji": "🏪",
+     "en": "a busy trade building",
+     "tones": [
+      {
+       "syl": "thị",
+       "name": "nặng",
+       "ko": "짧고 무겁게",
+       "shape": "↓"
+      },
+      {
+       "syl": "trường",
+       "name": "huyền",
+       "ko": "낮게 내려감",
+       "shape": "＼"
+      }
+     ],
+     "img": "n-thi-truong.webp"
+    }
+   ],
+   "dialog": {
+    "title": "달러 환율",
+    "emoji": "📰",
+    "lines": [
+     {
+      "vi": "Hôm nay tỷ giá đô la cao không?",
+      "ko": "오늘 달러 환율이 높은가요?",
+      "kr_read": "홈 나이 띠 자 도 라 까오 콩",
+      "who": "A",
+      "tones": [
+       {
+        "syl": "Hôm",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "nay",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "tỷ",
+        "name": "hỏi",
+        "ko": "내렸다 올림",
+        "shape": "∨"
+       },
+       {
+        "syl": "giá",
+        "name": "sắc",
+        "ko": "짧게 올라감",
+        "shape": "／"
+       },
+       {
+        "syl": "đô",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "la",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "cao",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "không?",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       }
+      ],
+      "gloss": []
+     },
+     {
+      "vi": "Vâng, hôm nay tỷ giá rất cao.",
+      "ko": "네, 오늘 환율이 매우 높아요.",
+      "kr_read": "벙 홈 나이 띠 자 젓 까오",
+      "who": "B",
+      "tones": [
+       {
+        "syl": "Vâng,",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "hôm",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "nay",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "tỷ",
+        "name": "hỏi",
+        "ko": "내렸다 올림",
+        "shape": "∨"
+       },
+       {
+        "syl": "giá",
+        "name": "sắc",
+        "ko": "짧게 올라감",
+        "shape": "／"
+       },
+       {
+        "syl": "rất",
+        "name": "sắc",
+        "ko": "짧게 올라감",
+        "shape": "／"
+       },
+       {
+        "syl": "cao.",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       }
+      ],
+      "gloss": []
+     }
+    ],
+    "extra": []
+   },
+   "n": 26
+  },
+  {
    "ts": "2026-12-02",
    "day": "Nno=44643",
    "track": "news",
@@ -244,7 +1228,7 @@
     ],
     "extra": []
    },
-   "n": 28
+   "n": 25
   },
   {
    "ts": "2026-12-02",
@@ -450,7 +1434,7 @@
     ],
     "extra": []
    },
-   "n": 27
+   "n": 24
   },
   {
    "ts": "2026-12-02",
@@ -674,7 +1658,7 @@
     ],
     "extra": []
    },
-   "n": 26
+   "n": 23
   },
   {
    "ts": "2026-12-02",
@@ -910,7 +1894,7 @@
     ],
     "extra": []
    },
-   "n": 25
+   "n": 22
   },
   {
    "ts": "2026-12-02",
@@ -1164,7 +2148,7 @@
     ],
     "extra": []
    },
-   "n": 24
+   "n": 21
   },
   {
    "ts": "2026-12-02",
@@ -1418,7 +2402,7 @@
     ],
     "extra": []
    },
-   "n": 23
+   "n": 20
   },
   {
    "ts": "2026-12-01",
@@ -1648,7 +2632,7 @@
     ],
     "extra": []
    },
-   "n": 22
+   "n": 19
   },
   {
    "ts": "2026-12-01",
@@ -1860,7 +2844,7 @@
     ],
     "extra": []
    },
-   "n": 21
+   "n": 18
   },
   {
    "ts": "2026-12-01",
@@ -2096,7 +3080,7 @@
     ],
     "extra": []
    },
-   "n": 20
+   "n": 17
   },
   {
    "ts": "2026-12-01",
@@ -2338,7 +3322,7 @@
     ],
     "extra": []
    },
-   "n": 19
+   "n": 16
   },
   {
    "ts": "2026-12-01",
@@ -2532,7 +3516,7 @@
     ],
     "extra": []
    },
-   "n": 18
+   "n": 15
   },
   {
    "ts": "2026-11-30",
@@ -2768,7 +3752,7 @@
     ],
     "extra": []
    },
-   "n": 17
+   "n": 14
   },
   {
    "ts": "2026-11-30",
@@ -2997,7 +3981,7 @@
     ],
     "extra": []
    },
-   "n": 16
+   "n": 13
   },
   {
    "ts": "2026-11-30",
@@ -3244,7 +4228,7 @@
     ],
     "extra": []
    },
-   "n": 15
+   "n": 12
   },
   {
    "ts": "2026-11-30",
@@ -3492,7 +4476,7 @@
     ],
     "extra": []
    },
-   "n": 14
+   "n": 11
   },
   {
    "ts": "2026-11-30",
@@ -3749,7 +4733,7 @@
     ],
     "extra": []
    },
-   "n": 13
+   "n": 10
   },
   {
    "ts": "2026-11-30",
@@ -3967,7 +4951,7 @@
     ],
     "extra": []
    },
-   "n": 12
+   "n": 9
   },
   {
    "ts": "2026-11-30",
@@ -4221,7 +5205,7 @@
     ],
     "extra": []
    },
-   "n": 11
+   "n": 8
   },
   {
    "ts": "2026-11-27",
@@ -4433,7 +5417,7 @@
     ],
     "extra": []
    },
-   "n": 10
+   "n": 7
   },
   {
    "ts": "2026-11-27",
@@ -4657,7 +5641,7 @@
     ],
     "extra": []
    },
-   "n": 9
+   "n": 6
   },
   {
    "ts": "2026-11-27",
@@ -4887,7 +5871,7 @@
     ],
     "extra": []
    },
-   "n": 8
+   "n": 5
   },
   {
    "ts": "2026-11-27",
@@ -5117,7 +6101,7 @@
     ],
     "extra": []
    },
-   "n": 7
+   "n": 4
   },
   {
    "ts": "2026-11-27",
@@ -5365,7 +6349,7 @@
     ],
     "extra": []
    },
-   "n": 6
+   "n": 3
   },
   {
    "ts": "2026-11-27",
@@ -5618,7 +6602,7 @@
     ],
     "extra": []
    },
-   "n": 5
+   "n": 2
   },
   {
    "ts": "2026-11-27",
@@ -5876,728 +6860,8 @@
     ],
     "extra": []
    },
-   "n": 4
-  },
-  {
-   "ts": "2026-11-26",
-   "day": "Nno=44602",
-   "track": "news",
-   "theme": "여권 순위",
-   "title": "베트남, 여권파워 89→85위 상승…199개국 중 50개국 무비자입국",
-   "u": "https://www.insidevina.com/news/articleView.html?idxno=44602",
-   "cat": "일자리",
-   "intro": "베트남 여권 파워 85위, 4계단 상승. 50개국 무비자, 동남아 일부 국가 앞서.",
-   "words": [
-    {
-     "vi": "vào",
-     "ko": "들어가다",
-     "kr_read": "바오",
-     "emoji": "🚪",
-     "en": "an open door",
-     "tones": [
-      {
-       "syl": "vào",
-       "name": "huyền",
-       "ko": "낮게 내려감",
-       "shape": "＼"
-      }
-     ],
-     "img": "n-vao.webp"
-    },
-    {
-     "vi": "lên",
-     "ko": "오르다",
-     "kr_read": "렌",
-     "emoji": "⬆️",
-     "en": "an up arrow",
-     "tones": [
-      {
-       "syl": "lên",
-       "name": "ngang",
-       "ko": "평평하게 그대로",
-       "shape": "—"
-      }
-     ],
-     "img": "n-len.webp"
-    },
-    {
-     "vi": "visa",
-     "ko": "비자",
-     "kr_read": "비 싸",
-     "emoji": "🛂",
-     "en": "a visa stamp",
-     "tones": [
-      {
-       "syl": "visa",
-       "name": "ngang",
-       "ko": "평평하게 그대로",
-       "shape": "—"
-      }
-     ],
-     "img": "n-visa.webp"
-    },
-    {
-     "vi": "công ty",
-     "ko": "회사",
-     "kr_read": "꽁 띠",
-     "emoji": "🏢",
-     "en": "a company building",
-     "tones": [
-      {
-       "syl": "công",
-       "name": "ngang",
-       "ko": "평평하게 그대로",
-       "shape": "—"
-      },
-      {
-       "syl": "ty",
-       "name": "ngang",
-       "ko": "평평하게 그대로",
-       "shape": "—"
-      }
-     ],
-     "img": "n-cong-ty.webp"
-    },
-    {
-     "vi": "việc",
-     "ko": "일",
-     "kr_read": "비엑",
-     "emoji": "💼",
-     "en": "a briefcase",
-     "tones": [
-      {
-       "syl": "việc",
-       "name": "nặng",
-       "ko": "짧고 무겁게",
-       "shape": "↓"
-      }
-     ],
-     "img": "n-viec.webp"
-    },
-    {
-     "vi": "nước",
-     "ko": "나라",
-     "kr_read": "느억",
-     "emoji": "💧",
-     "en": "a map of a country",
-     "tones": [
-      {
-       "syl": "nước",
-       "name": "sắc",
-       "ko": "짧게 올라감",
-       "shape": "／"
-      }
-     ],
-     "img": "n-nuoc.webp"
-    }
-   ],
-   "dialog": {
-    "title": "여권 순위",
-    "emoji": "📰",
-    "lines": [
-     {
-      "vi": "Đi Việt Nam không cần visa phải không?",
-      "ko": "베트남에 비자 없이 갈 수 있어요?",
-      "kr_read": "디 비엣 남 콩 껀 비 싸 파이 콩",
-      "who": "A",
-      "tones": [
-       {
-        "syl": "Đi",
-        "name": "ngang",
-        "ko": "평평하게 그대로",
-        "shape": "—"
-       },
-       {
-        "syl": "Việt",
-        "name": "nặng",
-        "ko": "짧고 무겁게",
-        "shape": "↓"
-       },
-       {
-        "syl": "Nam",
-        "name": "ngang",
-        "ko": "평평하게 그대로",
-        "shape": "—"
-       },
-       {
-        "syl": "không",
-        "name": "ngang",
-        "ko": "평평하게 그대로",
-        "shape": "—"
-       },
-       {
-        "syl": "cần",
-        "name": "huyền",
-        "ko": "낮게 내려감",
-        "shape": "＼"
-       },
-       {
-        "syl": "visa",
-        "name": "ngang",
-        "ko": "평평하게 그대로",
-        "shape": "—"
-       },
-       {
-        "syl": "phải",
-        "name": "hỏi",
-        "ko": "내렸다 올림",
-        "shape": "∨"
-       },
-       {
-        "syl": "không?",
-        "name": "ngang",
-        "ko": "평평하게 그대로",
-        "shape": "—"
-       }
-      ],
-      "gloss": []
-     },
-     {
-      "vi": "Đi việc cần visa.",
-      "ko": "일하러 가면 비자가 필요해요.",
-      "kr_read": "디 비엑 껀 비 싸",
-      "who": "B",
-      "tones": [
-       {
-        "syl": "Đi",
-        "name": "ngang",
-        "ko": "평평하게 그대로",
-        "shape": "—"
-       },
-       {
-        "syl": "việc",
-        "name": "nặng",
-        "ko": "짧고 무겁게",
-        "shape": "↓"
-       },
-       {
-        "syl": "cần",
-        "name": "huyền",
-        "ko": "낮게 내려감",
-        "shape": "＼"
-       },
-       {
-        "syl": "visa.",
-        "name": "ngang",
-        "ko": "평평하게 그대로",
-        "shape": "—"
-       }
-      ],
-      "gloss": []
-     }
-    ],
-    "extra": []
-   },
-   "n": 3
-  },
-  {
-   "ts": "2026-11-26",
-   "day": "Nno=44594",
-   "track": "news",
-   "theme": "고속철도 착공",
-   "title": "“아침은 하노이, 점심은 호치민” 베트남, ‘남북고속철’ 2028년 착공 목표…사업비 670억 달러",
-   "u": "https://www.insidevina.com/news/articleView.html?idxno=44594",
-   "cat": "정치",
-   "intro": "베트남이 남북고속철도를 2028년 말 착공하기로 했습니다. 완공 시 하노이-호치민 이동이 5시간대로 줄어듭니다.",
-   "words": [
-    {
-     "vi": "thời gian",
-     "ko": "시간",
-     "kr_read": "터이 잔",
-     "emoji": "⏳",
-     "en": "an hourglass",
-     "tones": [
-      {
-       "syl": "thời",
-       "name": "huyền",
-       "ko": "낮게 내려감",
-       "shape": "＼"
-      },
-      {
-       "syl": "gian",
-       "name": "ngang",
-       "ko": "평평하게 그대로",
-       "shape": "—"
-      }
-     ],
-     "img": "n-thoi-gian.webp"
-    },
-    {
-     "vi": "công ty",
-     "ko": "회사",
-     "kr_read": "꽁 띠",
-     "emoji": "🏢",
-     "en": "an office building",
-     "tones": [
-      {
-       "syl": "công",
-       "name": "ngang",
-       "ko": "평평하게 그대로",
-       "shape": "—"
-      },
-      {
-       "syl": "ty",
-       "name": "ngang",
-       "ko": "평평하게 그대로",
-       "shape": "—"
-      }
-     ],
-     "img": "n-cong-ty.webp"
-    },
-    {
-     "vi": "dự án",
-     "ko": "프로젝트",
-     "kr_read": "즈 안",
-     "emoji": "📋",
-     "en": "a clipboard with business documents",
-     "tones": [
-      {
-       "syl": "dự",
-       "name": "nặng",
-       "ko": "짧고 무겁게",
-       "shape": "↓"
-      },
-      {
-       "syl": "án",
-       "name": "sắc",
-       "ko": "짧게 올라감",
-       "shape": "／"
-      }
-     ],
-     "img": "n-du-an.webp"
-    },
-    {
-     "vi": "tàu hỏa",
-     "ko": "기차",
-     "kr_read": "따우 호아",
-     "emoji": "🚆",
-     "en": "a passenger train running on tracks",
-     "tones": [
-      {
-       "syl": "tàu",
-       "name": "huyền",
-       "ko": "낮게 내려감",
-       "shape": "＼"
-      },
-      {
-       "syl": "hỏa",
-       "name": "hỏi",
-       "ko": "내렸다 올림",
-       "shape": "∨"
-      }
-     ],
-     "img": "n-tau-hoa.webp"
-    },
-    {
-     "vi": "ga tàu",
-     "ko": "기차역",
-     "kr_read": "가 따우",
-     "emoji": "🚉",
-     "en": "a train station platform",
-     "tones": [
-      {
-       "syl": "ga",
-       "name": "ngang",
-       "ko": "평평하게 그대로",
-       "shape": "—"
-      },
-      {
-       "syl": "tàu",
-       "name": "huyền",
-       "ko": "낮게 내려감",
-       "shape": "＼"
-      }
-     ],
-     "img": "n-ga-tau.webp"
-    },
-    {
-     "vi": "vé tàu",
-     "ko": "기차표",
-     "kr_read": "배 따우",
-     "emoji": "🎟️",
-     "en": "a printed train ticket",
-     "tones": [
-      {
-       "syl": "vé",
-       "name": "sắc",
-       "ko": "짧게 올라감",
-       "shape": "／"
-      },
-      {
-       "syl": "tàu",
-       "name": "huyền",
-       "ko": "낮게 내려감",
-       "shape": "＼"
-      }
-     ],
-     "img": "n-ve-tau.webp"
-    }
-   ],
-   "dialog": {
-    "title": "고속철도 착공",
-    "emoji": "📰",
-    "lines": [
-     {
-      "vi": "Anh đi làm bằng tàu hỏa à?",
-      "ko": "기차 타고 출근해요?",
-      "kr_read": "아인 디 람 방 따우 호아 아",
-      "who": "A",
-      "tones": [
-       {
-        "syl": "Anh",
-        "name": "ngang",
-        "ko": "평평하게 그대로",
-        "shape": "—"
-       },
-       {
-        "syl": "đi",
-        "name": "ngang",
-        "ko": "평평하게 그대로",
-        "shape": "—"
-       },
-       {
-        "syl": "làm",
-        "name": "huyền",
-        "ko": "낮게 내려감",
-        "shape": "＼"
-       },
-       {
-        "syl": "bằng",
-        "name": "huyền",
-        "ko": "낮게 내려감",
-        "shape": "＼"
-       },
-       {
-        "syl": "tàu",
-        "name": "huyền",
-        "ko": "낮게 내려감",
-        "shape": "＼"
-       },
-       {
-        "syl": "hỏa",
-        "name": "hỏi",
-        "ko": "내렸다 올림",
-        "shape": "∨"
-       },
-       {
-        "syl": "à?",
-        "name": "huyền",
-        "ko": "낮게 내려감",
-        "shape": "＼"
-       }
-      ],
-      "gloss": []
-     },
-     {
-      "vi": "Vâng, tàu này đi rất nhanh.",
-      "ko": "네, 이 기차는 아주 빨라요.",
-      "kr_read": "벙 따우 나이 디 젓 나인",
-      "who": "B",
-      "tones": [
-       {
-        "syl": "Vâng,",
-        "name": "ngang",
-        "ko": "평평하게 그대로",
-        "shape": "—"
-       },
-       {
-        "syl": "tàu",
-        "name": "huyền",
-        "ko": "낮게 내려감",
-        "shape": "＼"
-       },
-       {
-        "syl": "này",
-        "name": "huyền",
-        "ko": "낮게 내려감",
-        "shape": "＼"
-       },
-       {
-        "syl": "đi",
-        "name": "ngang",
-        "ko": "평평하게 그대로",
-        "shape": "—"
-       },
-       {
-        "syl": "rất",
-        "name": "sắc",
-        "ko": "짧게 올라감",
-        "shape": "／"
-       },
-       {
-        "syl": "nhanh.",
-        "name": "ngang",
-        "ko": "평평하게 그대로",
-        "shape": "—"
-       }
-      ],
-      "gloss": []
-     }
-    ],
-    "extra": []
-   },
-   "n": 2
-  },
-  {
-   "ts": "2026-11-26",
-   "day": "Nno=44604",
-   "track": "news",
-   "theme": "고속철도 건설",
-   "title": "베트남, 5,300억 원 규모 ‘북남고속철 설계' 韓3개사 컨소시엄과 계약 체결",
-   "u": "https://www.insidevina.com/news/articleView.html?idxno=44604",
-   "cat": "경제",
-   "intro": "베트남 북남고속철도 사업이 한국 기업 포함 컨소시엄과 설계 계약을 맺었습니다. 2028년 착공 예정으로 하노이-호치민을 5시간대로 연결하는 역대급 사업입니다.",
-   "words": [
-    {
-     "vi": "thiết kế",
-     "ko": "설계/디자인",
-     "kr_read": "티엣 께",
-     "emoji": "📐",
-     "en": "a blueprint with a ruler",
-     "tones": [
-      {
-       "syl": "thiết",
-       "name": "sắc",
-       "ko": "짧게 올라감",
-       "shape": "／"
-      },
-      {
-       "syl": "kế",
-       "name": "sắc",
-       "ko": "짧게 올라감",
-       "shape": "／"
-      }
-     ],
-     "img": "n-thiet-ke.webp"
-    },
-    {
-     "vi": "hợp đồng",
-     "ko": "계약",
-     "kr_read": "헙 동",
-     "emoji": "📝",
-     "en": "a paper document with a signature",
-     "tones": [
-      {
-       "syl": "hợp",
-       "name": "nặng",
-       "ko": "짧고 무겁게",
-       "shape": "↓"
-      },
-      {
-       "syl": "đồng",
-       "name": "huyền",
-       "ko": "낮게 내려감",
-       "shape": "＼"
-      }
-     ],
-     "img": "n-hop-dong.webp"
-    },
-    {
-     "vi": "an toàn",
-     "ko": "안전",
-     "kr_read": "안 또안",
-     "emoji": "⛑️",
-     "en": "a yellow construction safety helmet",
-     "tones": [
-      {
-       "syl": "an",
-       "name": "ngang",
-       "ko": "평평하게 그대로",
-       "shape": "—"
-      },
-      {
-       "syl": "toàn",
-       "name": "huyền",
-       "ko": "낮게 내려감",
-       "shape": "＼"
-      }
-     ],
-     "img": "n-an-toan.webp"
-    },
-    {
-     "vi": "thời gian",
-     "ko": "시간",
-     "kr_read": "터이 잔",
-     "emoji": "⏰",
-     "en": "a classic round wall clock",
-     "tones": [
-      {
-       "syl": "thời",
-       "name": "huyền",
-       "ko": "낮게 내려감",
-       "shape": "＼"
-      },
-      {
-       "syl": "gian",
-       "name": "ngang",
-       "ko": "평평하게 그대로",
-       "shape": "—"
-      }
-     ],
-     "img": "n-thoi-gian.webp"
-    },
-    {
-     "vi": "tàu hỏa",
-     "ko": "기차",
-     "kr_read": "따우 호아",
-     "emoji": "🚂",
-     "en": "a modern high speed train on tracks",
-     "tones": [
-      {
-       "syl": "tàu",
-       "name": "huyền",
-       "ko": "낮게 내려감",
-       "shape": "＼"
-      },
-      {
-       "syl": "hỏa",
-       "name": "hỏi",
-       "ko": "내렸다 올림",
-       "shape": "∨"
-      }
-     ],
-     "img": "n-tau-hoa.webp"
-    },
-    {
-     "vi": "nhanh",
-     "ko": "빠르다",
-     "kr_read": "나인",
-     "emoji": "⚡",
-     "en": "a flash of light indicating speed",
-     "tones": [
-      {
-       "syl": "nhanh",
-       "name": "ngang",
-       "ko": "평평하게 그대로",
-       "shape": "—"
-      }
-     ],
-     "img": "n-nhanh.webp"
-    }
-   ],
-   "dialog": {
-    "title": "고속철도 건설",
-    "emoji": "📰",
-    "lines": [
-     {
-      "vi": "Đi vào miền Nam bằng tàu hỏa nhé?",
-      "ko": "남부에 기차 타고 갈까요?",
-      "kr_read": "디 바오 미엔 남 방 따우 호아 냬",
-      "who": "A",
-      "tones": [
-       {
-        "syl": "Đi",
-        "name": "ngang",
-        "ko": "평평하게 그대로",
-        "shape": "—"
-       },
-       {
-        "syl": "vào",
-        "name": "huyền",
-        "ko": "낮게 내려감",
-        "shape": "＼"
-       },
-       {
-        "syl": "miền",
-        "name": "huyền",
-        "ko": "낮게 내려감",
-        "shape": "＼"
-       },
-       {
-        "syl": "Nam",
-        "name": "ngang",
-        "ko": "평평하게 그대로",
-        "shape": "—"
-       },
-       {
-        "syl": "bằng",
-        "name": "huyền",
-        "ko": "낮게 내려감",
-        "shape": "＼"
-       },
-       {
-        "syl": "tàu",
-        "name": "huyền",
-        "ko": "낮게 내려감",
-        "shape": "＼"
-       },
-       {
-        "syl": "hỏa",
-        "name": "hỏi",
-        "ko": "내렸다 올림",
-        "shape": "∨"
-       },
-       {
-        "syl": "nhé?",
-        "name": "sắc",
-        "ko": "짧게 올라감",
-        "shape": "／"
-       }
-      ],
-      "gloss": []
-     },
-     {
-      "vi": "Vâng, đi bằng tàu hỏa rất an toàn.",
-      "ko": "네, 기차로 가는 게 매우 안전해요.",
-      "kr_read": "벙 디 방 따우 호아 젓 안 또안",
-      "who": "B",
-      "tones": [
-       {
-        "syl": "Vâng,",
-        "name": "ngang",
-        "ko": "평평하게 그대로",
-        "shape": "—"
-       },
-       {
-        "syl": "đi",
-        "name": "ngang",
-        "ko": "평평하게 그대로",
-        "shape": "—"
-       },
-       {
-        "syl": "bằng",
-        "name": "huyền",
-        "ko": "낮게 내려감",
-        "shape": "＼"
-       },
-       {
-        "syl": "tàu",
-        "name": "huyền",
-        "ko": "낮게 내려감",
-        "shape": "＼"
-       },
-       {
-        "syl": "hỏa",
-        "name": "hỏi",
-        "ko": "내렸다 올림",
-        "shape": "∨"
-       },
-       {
-        "syl": "rất",
-        "name": "sắc",
-        "ko": "짧게 올라감",
-        "shape": "／"
-       },
-       {
-        "syl": "an",
-        "name": "ngang",
-        "ko": "평평하게 그대로",
-        "shape": "—"
-       },
-       {
-        "syl": "toàn.",
-        "name": "huyền",
-        "ko": "낮게 내려감",
-        "shape": "＼"
-       }
-      ],
-      "gloss": []
-     }
-    ],
-    "extra": []
-   },
    "n": 1
   }
  ],
- "updated": "2026-12-03 22:07"
+ "updated": "2026-12-04 06:11"
 }
