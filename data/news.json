@@ -1,22 +1,6 @@
 {
- "updated": "2026-12-05 04:35",
+ "updated": "2026-12-05 12:00",
  "items": [
-  {
-   "s": "인사이드비나",
-   "t": "'신용융자·중개 주력'이라더니… NH투자證베트남, 본업 10억 적자에 자산 절반은 은행 예금 [베트남 진출기업 해부]",
-   "u": "https://www.insidevina.com/news/articleView.html?idxno=44668",
-   "d": "12월 04일",
-   "ts": "2026-12-04",
-   "care": 22
-  },
-  {
-   "s": "인사이드비나",
-   "t": "‘고물가 끝났나?’ 베트남, 11월 들어 소비자물가 큰 폭 하락…CPI 전월比 1.4%↓",
-   "u": "https://www.insidevina.com/news/articleView.html?idxno=44664",
-   "d": "12월 04일",
-   "ts": "2026-12-04",
-   "care": 19
-  },
   {
    "s": "인사이드비나",
    "t": "Singapore investigates restaurant group Crystal Jade’s central kitchen operator over potential salary offenses",
@@ -35,8 +19,24 @@
   },
   {
    "s": "인사이드비나",
+   "t": "베트남 제조업, 17개월 연속 경기확장 국면…11월 PMI 52.1 전월比 0.2p↓",
+   "u": "https://www.insidevina.com/news/articleView.html?idxno=44670",
+   "d": "12월 04일",
+   "ts": "2026-12-04",
+   "care": 15
+  },
+  {
+   "s": "인사이드비나",
    "t": "Vietnam-Singapore Industrial Park unveils green development model",
    "u": "https://e.vnexpress.net/news/business/vietnam-singapore-industrial-park-unveils-green-development-model-5152254.html",
+   "d": "12월 04일",
+   "ts": "2026-12-04",
+   "care": 15
+  },
+  {
+   "s": "인사이드비나",
+   "t": "Citi sees Vietnam, South Korea as key drivers of Asian growth",
+   "u": "https://e.vnexpress.net/news/business/citi-sees-vietnam-south-korea-as-key-drivers-of-asian-growth-5152041.html",
    "d": "12월 04일",
    "ts": "2026-12-04",
    "care": 15
@@ -64,6 +64,30 @@
    "d": "12월 04일",
    "ts": "2026-12-04",
    "care": 13
+  },
+  {
+   "s": "인사이드비나",
+   "t": "How the metro network will transform travel in Ho Chi Minh City",
+   "u": "https://e.vnexpress.net/news/news/how-the-metro-network-will-transform-travel-in-ho-chi-minh-city-5152090.html",
+   "d": "12월 04일",
+   "ts": "2026-12-04",
+   "care": 8
+  },
+  {
+   "s": "인사이드비나",
+   "t": "'신용융자·중개 주력'이라더니… NH투자證베트남, 본업 10억 적자에 자산 절반은 은행 예금 [베트남 진출기업 해부]",
+   "u": "https://www.insidevina.com/news/articleView.html?idxno=44668",
+   "d": "12월 04일",
+   "ts": "2026-12-04",
+   "care": 22
+  },
+  {
+   "s": "인사이드비나",
+   "t": "‘고물가 끝났나?’ 베트남, 11월 들어 소비자물가 큰 폭 하락…CPI 전월比 1.4%↓",
+   "u": "https://www.insidevina.com/news/articleView.html?idxno=44664",
+   "d": "12월 04일",
+   "ts": "2026-12-04",
+   "care": 19
   },
   {
    "s": "인사이드비나",
