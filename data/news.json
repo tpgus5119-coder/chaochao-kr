@@ -1,6 +1,87 @@
 {
- "updated": "2026-12-07 11:45",
+ "updated": "2026-12-08 09:17",
  "items": [
+  {
+   "s": "인사이드비나",
+   "t": "[베트남 주간 이슈] 한국 신규투자 58.6억 달러 2위·삼성 반도체 후공정 확장…美 관세 35% 예고는 변수",
+   "u": "https://www.insidevina.com/news/articleView.html?idxno=44687",
+   "d": "12월 07일",
+   "ts": "2026-12-07",
+   "care": 25
+  },
+  {
+   "s": "인사이드비나",
+   "t": "베트남, ‘관광비자’ 불법취업 외국인 적발 시 과태료 2,500만 동…최대 추방",
+   "u": "https://www.insidevina.com/news/articleView.html?idxno=44679",
+   "d": "12월 07일",
+   "ts": "2026-12-07",
+   "care": 19,
+   "cat": "문화"
+  },
+  {
+   "s": "인사이드비나",
+   "t": "일론 머스크의 ‘스페이스X’, 베트남 내 스타링크 공급망 구축 추진",
+   "u": "https://www.insidevina.com/news/articleView.html?idxno=44685",
+   "d": "12월 07일",
+   "ts": "2026-12-07",
+   "care": 19
+  },
+  {
+   "s": "인사이드비나",
+   "t": "베트남, 자국학생 사립학교 ‘국제교육과정’ 10학년부터 허용 추진…유치원~중학교 제한",
+   "u": "https://www.insidevina.com/news/articleView.html?idxno=44683",
+   "d": "12월 07일",
+   "ts": "2026-12-07",
+   "care": 19
+  },
+  {
+   "s": "인사이드비나",
+   "t": "‘2026년 동남아 10대 IPO’에 베트남 3개社 포함…전체 공모 규모 7.8억 달러",
+   "u": "https://www.insidevina.com/news/articleView.html?idxno=44684",
+   "d": "12월 07일",
+   "ts": "2026-12-07",
+   "care": 19
+  },
+  {
+   "s": "인사이드비나",
+   "t": "Apax Leaders English school boss faces life in prison as 10,000 investors recover just 0.02% of $324M scammed",
+   "u": "https://e.vnexpress.net/news/news/crime/apax-leaders-english-school-boss-faces-life-in-prison-as-10-000-investors-recover-just-0-02-of-324m-scammed-5153233.html",
+   "d": "12월 07일",
+   "ts": "2026-12-07",
+   "care": 16
+  },
+  {
+   "s": "인사이드비나",
+   "t": "베트남, 올해 ‘디지털광고’ 규모 43.5조 동…구글·메타 등 해외 플랫폼 비중 75% 육박",
+   "u": "https://www.insidevina.com/news/articleView.html?idxno=44682",
+   "d": "12월 07일",
+   "ts": "2026-12-07",
+   "care": 13
+  },
+  {
+   "s": "인사이드비나",
+   "t": "Vietnamese UNESCO tourism hotspot lays groundwork for international airport",
+   "u": "https://e.vnexpress.net/news/news/traffic/vietnamese-unesco-tourism-hotspot-lays-groundwork-for-international-airport-5153310.html",
+   "d": "12월 07일",
+   "ts": "2026-12-07",
+   "care": 13
+  },
+  {
+   "s": "인사이드비나",
+   "t": "Hanoi plans to restrict private vehicle registrations to foster use of public transport",
+   "u": "https://e.vnexpress.net/news/news/traffic/hanoi-plans-to-restrict-private-vehicle-registrations-to-foster-use-of-public-transport-5153336.html",
+   "d": "12월 07일",
+   "ts": "2026-12-07",
+   "care": 13
+  },
+  {
+   "s": "인사이드비나",
+   "t": "Hanoi plans 86-story Trump Tower worth $919M",
+   "u": "https://e.vnexpress.net/news/business/property/hanoi-plans-86-story-trump-tower-worth-919m-5153375.html",
+   "d": "12월 07일",
+   "ts": "2026-12-07",
+   "care": 13
+  },
   {
    "s": "인사이드비나",
    "t": "Israeli man overcomes hurdles to marry Hanoi CEO with her mother’s blessing",
@@ -393,94 +474,6 @@
    "d": "12월 01일",
    "ts": "2026-12-01",
    "care": 8
-  },
-  {
-   "s": "인사이드비나",
-   "t": "South Korean CEO breaks company rule to marry Vietnamese employee",
-   "u": "https://e.vnexpress.net/news/life/trend/south-korean-ceo-breaks-company-rule-to-marry-vietnamese-employee-5150629.html",
-   "d": "11월 30일",
-   "ts": "2026-11-30",
-   "care": 21
-  },
-  {
-   "s": "인사이드비나",
-   "t": "Dollar slips against dong on black market",
-   "u": "https://e.vnexpress.net/news/business/markets/dollar-slips-against-dong-on-black-market-5150626.html",
-   "d": "11월 30일",
-   "ts": "2026-11-30",
-   "care": 16
-  },
-  {
-   "s": "인사이드비나",
-   "t": "Accor executive warns Thailand of growing tourism competition from Vietnam's Phu Quoc",
-   "u": "https://e.vnexpress.net/news/travel/places/accor-executive-warns-thailand-of-growing-tourism-competition-from-vietnam-s-phu-quoc-5150483.html",
-   "d": "11월 30일",
-   "ts": "2026-11-30",
-   "care": 14
-  },
-  {
-   "s": "인사이드비나",
-   "t": "베트남 꽝닌, 내년 중반 ‘플라잉택시’ 시험비행 추진…FPT·日스카이드라이브 제안",
-   "u": "https://www.insidevina.com/news/articleView.html?idxno=44624",
-   "d": "11월 30일",
-   "ts": "2026-11-30",
-   "care": 13
-  },
-  {
-   "s": "인사이드비나",
-   "t": "Inside the career of Thai billionaire heir Phoom Chirathivat, cut short at 37",
-   "u": "https://e.vnexpress.net/news/business/billionaires/inside-the-career-of-thai-billionaire-heir-phoom-chirathivat-cut-short-at-37-5150538.html",
-   "d": "11월 30일",
-   "ts": "2026-11-30",
-   "care": 12
-  },
-  {
-   "s": "인사이드비나",
-   "t": "‘美관세 35% 직면’ 베트남 총리 “무역협상 마무리 단계…실제 세율 훨씬 낮을 것”",
-   "u": "https://www.insidevina.com/news/articleView.html?idxno=44619",
-   "d": "11월 30일",
-   "ts": "2026-11-30",
-   "care": 10
-  },
-  {
-   "s": "인사이드비나",
-   "t": "베트남 부총리 “롱탄신공항 ‘절차위반’ 전수점검 해야”…개항 전 안전 확보 주문",
-   "u": "https://www.insidevina.com/news/articleView.html?idxno=44627",
-   "d": "11월 30일",
-   "ts": "2026-11-30",
-   "care": 22
-  },
-  {
-   "s": "인사이드비나",
-   "t": "곳간은 채우고 문단속은 놓쳤다…KB증권 베트남, 배당 '0'에 중개 적자·제재 세 번 [베트남 진출기업 해부]",
-   "u": "https://www.insidevina.com/news/articleView.html?idxno=44605",
-   "d": "11월 30일",
-   "ts": "2026-11-30",
-   "care": 20
-  },
-  {
-   "s": "인사이드비나",
-   "t": "신한은행베트남 온라인뱅킹 또 '먹통'…\"정상 운영 중\" 사과문 띄운 날 재발(3보)",
-   "u": "https://www.insidevina.com/news/articleView.html?idxno=44625",
-   "d": "11월 30일",
-   "ts": "2026-11-30",
-   "care": 19
-  },
-  {
-   "s": "인사이드비나",
-   "t": "베트남 “2045년 1인당 GDP 3만불 달성 가능”…국책연구소 발표",
-   "u": "https://www.insidevina.com/news/articleView.html?idxno=44620",
-   "d": "11월 30일",
-   "ts": "2026-11-30",
-   "care": 14
-  },
-  {
-   "s": "인사이드비나",
-   "t": "무디스, 베트남 국가신용등급 'Ba2→Ba1' 상향 조정…전망은 ‘안정적’ 제시",
-   "u": "https://www.insidevina.com/news/articleView.html?idxno=44621",
-   "d": "11월 30일",
-   "ts": "2026-11-30",
-   "care": 13
   }
  ]
 }
