@@ -246,7 +246,7 @@
     ],
     "extra": []
    },
-   "n": 28
+   "n": 29
   },
   {
    "ts": "2026-12-07",
@@ -481,7 +481,7 @@
     ],
     "extra": []
    },
-   "n": 27
+   "n": 28
   },
   {
    "ts": "2026-12-07",
@@ -699,7 +699,7 @@
     ],
     "extra": []
    },
-   "n": 26
+   "n": 27
   },
   {
    "ts": "2026-12-07",
@@ -925,6 +925,218 @@
        },
        {
         "syl": "rồi.",
+        "name": "huyền",
+        "ko": "낮게 내려감",
+        "shape": "＼"
+       }
+      ],
+      "gloss": []
+     }
+    ],
+    "extra": []
+   },
+   "n": 26
+  },
+  {
+   "ts": "2026-12-07",
+   "day": "Nno=44686",
+   "track": "news",
+   "theme": "수출과 농산물",
+   "title": "베트남, ‘농림축수산’ 수출 증가세 지속…11월까지 700억 달러 돌파 전년동기比 9.5%↑",
+   "u": "https://www.insidevina.com/news/articleView.html?idxno=44686",
+   "cat": "경제",
+   "intro": "올해 1~11월 베트남의 농림축수산 수출액이 700억 달러를 돌파했다. 중국, 미국, 일본 등이 주요 수출 시장으로 높은 비중을 차지했다.",
+   "words": [
+    {
+     "vi": "gạo",
+     "ko": "쌀",
+     "kr_read": "가오",
+     "emoji": "🍚",
+     "en": "a bowl of white rice on a wooden table",
+     "tones": [
+      {
+       "syl": "gạo",
+       "name": "nặng",
+       "ko": "짧고 무겁게",
+       "shape": "↓"
+      }
+     ],
+     "img": "n-gao.webp"
+    },
+    {
+     "vi": "cà phê",
+     "ko": "커피",
+     "kr_read": "까 페",
+     "emoji": "☕",
+     "en": "a hot cup of coffee with steam rising",
+     "tones": [
+      {
+       "syl": "cà",
+       "name": "huyền",
+       "ko": "낮게 내려감",
+       "shape": "＼"
+      },
+      {
+       "syl": "phê",
+       "name": "ngang",
+       "ko": "평평하게 그대로",
+       "shape": "—"
+      }
+     ],
+     "img": "n-ca-phe.webp"
+    },
+    {
+     "vi": "sữa",
+     "ko": "우유",
+     "kr_read": "쓰어",
+     "emoji": "🥛",
+     "en": "a glass of fresh milk",
+     "tones": [
+      {
+       "syl": "sữa",
+       "name": "ngã",
+       "ko": "끊었다 올림",
+       "shape": "∿"
+      }
+     ],
+     "img": "n-sua.webp"
+    },
+    {
+     "vi": "chợ",
+     "ko": "시장",
+     "kr_read": "쩌",
+     "emoji": "🛒",
+     "en": "a busy local market with fresh fruits and vegetables",
+     "tones": [
+      {
+       "syl": "chợ",
+       "name": "nặng",
+       "ko": "짧고 무겁게",
+       "shape": "↓"
+      }
+     ],
+     "img": "n-cho.webp"
+    },
+    {
+     "vi": "gỗ",
+     "ko": "목재",
+     "kr_read": "고",
+     "emoji": "🪵",
+     "en": "stacked wooden logs in a warehouse",
+     "tones": [
+      {
+       "syl": "gỗ",
+       "name": "ngã",
+       "ko": "끊었다 올림",
+       "shape": "∿"
+      }
+     ],
+     "img": "n-go.webp"
+    },
+    {
+     "vi": "muối",
+     "ko": "소금",
+     "kr_read": "무오이",
+     "emoji": "🧂",
+     "en": "a small bowl of white salt",
+     "tones": [
+      {
+       "syl": "muối",
+       "name": "sắc",
+       "ko": "짧게 올라감",
+       "shape": "／"
+      }
+     ],
+     "img": "n-muoi.webp"
+    }
+   ],
+   "dialog": {
+    "title": "수출과 농산물",
+    "emoji": "📰",
+    "lines": [
+     {
+      "vi": "Giá gạo hôm nay bao nhiêu?",
+      "ko": "오늘 쌀 가격이 얼마인가요?",
+      "kr_read": "자 가오 홈 나이 바오 니에우",
+      "who": "A",
+      "tones": [
+       {
+        "syl": "Giá",
+        "name": "sắc",
+        "ko": "짧게 올라감",
+        "shape": "／"
+       },
+       {
+        "syl": "gạo",
+        "name": "nặng",
+        "ko": "짧고 무겁게",
+        "shape": "↓"
+       },
+       {
+        "syl": "hôm",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "nay",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "bao",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "nhiêu?",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       }
+      ],
+      "gloss": []
+     },
+     {
+      "vi": "Một ký giá hai mươi nghìn.",
+      "ko": "일 킬로그램에 이만 동입니다.",
+      "kr_read": "못 끼 자 하이 므어이 응인",
+      "who": "B",
+      "tones": [
+       {
+        "syl": "Một",
+        "name": "nặng",
+        "ko": "짧고 무겁게",
+        "shape": "↓"
+       },
+       {
+        "syl": "ký",
+        "name": "sắc",
+        "ko": "짧게 올라감",
+        "shape": "／"
+       },
+       {
+        "syl": "giá",
+        "name": "sắc",
+        "ko": "짧게 올라감",
+        "shape": "／"
+       },
+       {
+        "syl": "hai",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "mươi",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "nghìn.",
         "name": "huyền",
         "ko": "낮게 내려감",
         "shape": "＼"
@@ -6620,5 +6832,5 @@
    "n": 1
   }
  ],
- "updated": "2026-12-08 09:41"
+ "updated": "2026-12-08 16:24"
 }
