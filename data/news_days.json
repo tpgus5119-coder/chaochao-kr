@@ -239,6 +239,236 @@
     ],
     "extra": []
    },
+   "n": 28
+  },
+  {
+   "ts": "2026-12-09",
+   "day": "Nno=44695",
+   "track": "news",
+   "theme": "도전과 성장",
+   "title": "[베트남人 인터뷰] 판티테 \"어머니가 건넨 전 재산 50만 동\"…삼성SDI 사원에서 삼성메디슨 마케터까지",
+   "u": "https://www.insidevina.com/news/articleView.html?idxno=44695",
+   "cat": "경제",
+   "intro": "삼성 베트남 사원에서 한국 석사를 거쳐 마케터가 된 판티테 씨 기사입니다. 가족의 믿음과 끊임없는 노력으로 한국 취업의 꿈을 이루었습니다.",
+   "words": [
+    {
+     "vi": "mẹ",
+     "ko": "어머니",
+     "kr_read": "매",
+     "emoji": "👩‍🦳",
+     "en": "a middle aged Asian woman smiling",
+     "tones": [
+      {
+       "syl": "mẹ",
+       "name": "nặng",
+       "ko": "짧고 무겁게",
+       "shape": "↓"
+      }
+     ],
+     "img": "n-me.webp"
+    },
+    {
+     "vi": "tiền",
+     "ko": "돈",
+     "kr_read": "띠엔",
+     "emoji": "💵",
+     "en": "paper money bills",
+     "tones": [
+      {
+       "syl": "tiền",
+       "name": "huyền",
+       "ko": "낮게 내려감",
+       "shape": "＼"
+      }
+     ],
+     "img": "n-tien.webp"
+    },
+    {
+     "vi": "học",
+     "ko": "공부하다",
+     "kr_read": "혹",
+     "emoji": "📚",
+     "en": "a student reading a book at a desk",
+     "tones": [
+      {
+       "syl": "học",
+       "name": "nặng",
+       "ko": "짧고 무겁게",
+       "shape": "↓"
+      }
+     ],
+     "img": "n-hoc.webp"
+    },
+    {
+     "vi": "làm việc",
+     "ko": "일하다",
+     "kr_read": "람 비엑",
+     "emoji": "💻",
+     "en": "a person working on a laptop at an office desk",
+     "tones": [
+      {
+       "syl": "làm",
+       "name": "huyền",
+       "ko": "낮게 내려감",
+       "shape": "＼"
+      },
+      {
+       "syl": "việc",
+       "name": "nặng",
+       "ko": "짧고 무겁게",
+       "shape": "↓"
+      }
+     ],
+     "img": "n-lam-viec.webp"
+    },
+    {
+     "vi": "công ty",
+     "ko": "회사",
+     "kr_read": "꽁 띠",
+     "emoji": "🏢",
+     "en": "a modern office building",
+     "tones": [
+      {
+       "syl": "công",
+       "name": "ngang",
+       "ko": "평평하게 그대로",
+       "shape": "—"
+      },
+      {
+       "syl": "ty",
+       "name": "ngang",
+       "ko": "평평하게 그대로",
+       "shape": "—"
+      }
+     ],
+     "img": "n-cong-ty.webp"
+    },
+    {
+     "vi": "phiên dịch",
+     "ko": "통역하다",
+     "kr_read": "피엔 직",
+     "emoji": "🗣️",
+     "en": "two people talking with speech bubbles",
+     "tones": [
+      {
+       "syl": "phiên",
+       "name": "ngang",
+       "ko": "평평하게 그대로",
+       "shape": "—"
+      },
+      {
+       "syl": "dịch",
+       "name": "nặng",
+       "ko": "짧고 무겁게",
+       "shape": "↓"
+      }
+     ],
+     "img": "n-phien-dich.webp"
+    }
+   ],
+   "dialog": {
+    "title": "도전과 성장",
+    "emoji": "📰",
+    "lines": [
+     {
+      "vi": "Em đang học tiếng Việt à?",
+      "ko": "베트남어를 공부하는 중인가요?",
+      "kr_read": "앰 당 혹 띠엥 비엣 아",
+      "who": "A",
+      "tones": [
+       {
+        "syl": "Em",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "đang",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "học",
+        "name": "nặng",
+        "ko": "짧고 무겁게",
+        "shape": "↓"
+       },
+       {
+        "syl": "tiếng",
+        "name": "sắc",
+        "ko": "짧게 올라감",
+        "shape": "／"
+       },
+       {
+        "syl": "Việt",
+        "name": "nặng",
+        "ko": "짧고 무겁게",
+        "shape": "↓"
+       },
+       {
+        "syl": "à?",
+        "name": "huyền",
+        "ko": "낮게 내려감",
+        "shape": "＼"
+       }
+      ],
+      "gloss": []
+     },
+     {
+      "vi": "Vâng, tôi muốn làm việc tốt hơn.",
+      "ko": "네, 일을 더 잘하고 싶어요.",
+      "kr_read": "벙 또이 무온 람 비엑 똣 헌",
+      "who": "B",
+      "tones": [
+       {
+        "syl": "Vâng,",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "tôi",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "muốn",
+        "name": "sắc",
+        "ko": "짧게 올라감",
+        "shape": "／"
+       },
+       {
+        "syl": "làm",
+        "name": "huyền",
+        "ko": "낮게 내려감",
+        "shape": "＼"
+       },
+       {
+        "syl": "việc",
+        "name": "nặng",
+        "ko": "짧고 무겁게",
+        "shape": "↓"
+       },
+       {
+        "syl": "tốt",
+        "name": "sắc",
+        "ko": "짧게 올라감",
+        "shape": "／"
+       },
+       {
+        "syl": "hơn.",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       }
+      ],
+      "gloss": []
+     }
+    ],
+    "extra": []
+   },
    "n": 27
   },
   {
@@ -6490,5 +6720,5 @@
    "n": 1
   }
  ],
- "updated": "2026-12-10 10:24"
+ "updated": "2026-12-10 18:56"
 }

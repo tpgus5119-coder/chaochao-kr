@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10 10:15",
+ "updated": "2026-12-10 18:52",
  "items": [
   {
    "s": "인사이드비나",
@@ -16,6 +16,30 @@
    "d": "12월 09일",
    "ts": "2026-12-09",
    "care": 19
+  },
+  {
+   "s": "인사이드비나",
+   "t": "World Bank, ADB lift Vietnam's 2026 GDP growth forecasts to 9% or higher",
+   "u": "https://e.vnexpress.net/news/business/economy/world-bank-adb-lift-vietnam-s-2026-gdp-growth-forecasts-to-9-or-higher-5154295.html",
+   "d": "12월 09일",
+   "ts": "2026-12-09",
+   "care": 16
+  },
+  {
+   "s": "인사이드비나",
+   "t": "[베트남人 인터뷰] 판티테 \"어머니가 건넨 전 재산 50만 동\"…삼성SDI 사원에서 삼성메디슨 마케터까지",
+   "u": "https://www.insidevina.com/news/articleView.html?idxno=44695",
+   "d": "12월 09일",
+   "ts": "2026-12-09",
+   "care": 15
+  },
+  {
+   "s": "인사이드비나",
+   "t": "English language school chain AMES confirms closure of 15 centers across Vietnam",
+   "u": "https://e.vnexpress.net/news/education/english-language-school-chain-ames-that-has-taught-200-000-students-to-close-15-centers-across-vietnam-5154049.html",
+   "d": "12월 09일",
+   "ts": "2026-12-09",
+   "care": 12
   },
   {
    "s": "인사이드비나",
@@ -43,14 +67,6 @@
   },
   {
    "s": "인사이드비나",
-   "t": "English language school chain AMES confirms closure of 15 centers across Vietnam",
-   "u": "https://e.vnexpress.net/news/education/english-language-school-chain-ames-that-has-taught-200-000-students-to-close-15-centers-across-vietnam-5154049.html",
-   "d": "12월 09일",
-   "ts": "2026-12-09",
-   "care": 12
-  },
-  {
-   "s": "인사이드비나",
    "t": "Vietnam shifts toward higher-value electronics manufacturing: DigiKey executive",
    "u": "https://e.vnexpress.net/news/business/vietnam-shifts-toward-higher-value-electronics-manufacturing-digikey-executive-5153592.html",
    "d": "12월 08일",
@@ -75,6 +91,14 @@
   },
   {
    "s": "인사이드비나",
+   "t": "AI reshapes hiring standards for a new generation of graduates",
+   "u": "https://e.vnexpress.net/news/news/education/ai-reshapes-hiring-standards-for-a-new-generation-of-graduates-5151807.html",
+   "d": "12월 08일",
+   "ts": "2026-12-08",
+   "care": 15
+  },
+  {
+   "s": "인사이드비나",
    "t": "Vietnam tourism boom raises question of how to monetize visitor numbers",
    "u": "https://e.vnexpress.net/news/travel/vietnam-tourism-boom-raises-question-of-how-to-monetize-visitor-numbers-5153668.html",
    "d": "12월 08일",
@@ -88,14 +112,6 @@
    "d": "12월 08일",
    "ts": "2026-12-08",
    "care": 16
-  },
-  {
-   "s": "인사이드비나",
-   "t": "AI reshapes hiring standards for a new generation of graduates",
-   "u": "https://e.vnexpress.net/news/news/education/ai-reshapes-hiring-standards-for-a-new-generation-of-graduates-5151807.html",
-   "d": "12월 08일",
-   "ts": "2026-12-08",
-   "care": 15
   },
   {
    "s": "인사이드비나",
