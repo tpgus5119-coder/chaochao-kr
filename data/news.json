@@ -1,13 +1,45 @@
 {
- "updated": "2026-12-12 20:22",
+ "updated": "2026-12-13 11:32",
  "items": [
   {
    "s": "인사이드비나",
-   "t": "본사 보증 업고 빚 늘렸는데…신한證베트남, 이자 50% 늘며 이익 13% 감소 [베트남 진출기업 해부]",
-   "u": "https://www.insidevina.com/news/articleView.html?idxno=44714",
+   "t": "[베트남 돋보기] 한국에 사는 베트남 여성과 남성은 어느 지역에 많을까?",
+   "u": "https://www.insidevina.com/news/articleView.html?idxno=44725",
+   "d": "12월 12일",
+   "ts": "2026-12-12",
+   "care": 20
+  },
+  {
+   "s": "인사이드비나",
+   "t": "Thai investors fetch $1.69B in dividends from Vietnamese companies",
+   "u": "https://e.vnexpress.net/news/business/companies/thai-investors-fetch-1-69b-in-dividends-from-vietnamese-companies-5154944.html",
+   "d": "12월 12일",
+   "ts": "2026-12-12",
+   "care": 14
+  },
+  {
+   "s": "인사이드비나",
+   "t": "Vietnamese man quits France master's program to sell beef noodles",
+   "u": "https://e.vnexpress.net/news/travel/food-recipes/vietnamese-man-quits-france-master-s-program-to-sell-beef-noodles-5148737.html",
+   "d": "12월 12일",
+   "ts": "2026-12-12",
+   "care": 13
+  },
+  {
+   "s": "인사이드비나",
+   "t": "Vietnam targets domestic production of high-speed rails",
+   "u": "https://e.vnexpress.net/news/news/traffic/vietnam-targets-domestic-production-of-high-speed-rails-5155251.html",
+   "d": "12월 12일",
+   "ts": "2026-12-12",
+   "care": 12
+  },
+  {
+   "s": "인사이드비나",
+   "t": "‘I feel like I am truly living’: American woman, 71, starts over in Vietnam",
+   "u": "https://e.vnexpress.net/news/life/i-feel-like-i-am-truly-living-american-woman-71-starts-over-in-vietnam-5155119.html",
    "d": "12월 11일",
    "ts": "2026-12-11",
-   "care": 18
+   "care": 13
   },
   {
    "s": "인사이드비나",
@@ -16,6 +48,14 @@
    "d": "12월 11일",
    "ts": "2026-12-11",
    "care": 11
+  },
+  {
+   "s": "인사이드비나",
+   "t": "본사 보증 업고 빚 늘렸는데…신한證베트남, 이자 50% 늘며 이익 13% 감소 [베트남 진출기업 해부]",
+   "u": "https://www.insidevina.com/news/articleView.html?idxno=44714",
+   "d": "12월 11일",
+   "ts": "2026-12-11",
+   "care": 18
   },
   {
    "s": "인사이드비나",
@@ -441,38 +481,6 @@
    "u": "https://e.vnexpress.net/news/life/trend/japanese-man-who-has-never-visited-vietnam-runs-one-of-japan-s-top-10-banh-mi-shops-5149340.html",
    "d": "12월 06일",
    "ts": "2026-12-06",
-   "care": 13
-  },
-  {
-   "s": "인사이드비나",
-   "t": "Hundreds of cars and motorbikes await test drivers at Vietnam's largest auto show",
-   "u": "https://e.vnexpress.net/photo/companies/hundreds-of-cars-and-motorbikes-await-test-drivers-at-vietnams-largest-auto-show-5152709.html",
-   "d": "12월 05일",
-   "ts": "2026-12-05",
-   "care": 15
-  },
-  {
-   "s": "인사이드비나",
-   "t": "St. Petersburg museum to add Vietnamese architecture student's Mekong Delta design to its collection",
-   "u": "https://e.vnexpress.net/news/news/education/st-petersburg-museum-to-add-vietnamese-architecture-student-s-mekong-delta-design-to-its-collection-5151975.html",
-   "d": "12월 05일",
-   "ts": "2026-12-05",
-   "care": 13
-  },
-  {
-   "s": "인사이드비나",
-   "t": "Steel billionaire Tran Dinh Long’s son named CEO of Hoa Phat subsidiary",
-   "u": "https://e.vnexpress.net/news/business/companies/steel-billionaire-tran-dinh-long-s-son-named-ceo-of-hoa-phat-subsidiary-5152463.html",
-   "d": "12월 05일",
-   "ts": "2026-12-05",
-   "care": 11
-  },
-  {
-   "s": "인사이드비나",
-   "t": "Vietnam's homegrown submarine and truck-mounted howitzer take their places ahead of Hanoi defense expo",
-   "u": "https://e.vnexpress.net/photo/news/vietnams-homegrown-submarine-and-truck-mounted-howitzer-take-their-places-ahead-of-hanoi-defense-expo-5152787.html",
-   "d": "12월 05일",
-   "ts": "2026-12-05",
    "care": 13
   }
  ]

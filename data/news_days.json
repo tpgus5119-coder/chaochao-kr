@@ -1,6 +1,229 @@
 {
  "days": [
   {
+   "ts": "2026-12-12",
+   "day": "Nno=44725",
+   "track": "news",
+   "theme": "국내 베트남인",
+   "title": "[베트남 돋보기] 한국에 사는 베트남 여성과 남성은 어느 지역에 많을까?",
+   "u": "https://www.insidevina.com/news/articleView.html?idxno=44725",
+   "cat": "경제",
+   "intro": "한국 내 베트남인은 남녀 비율이 비슷합니다. 지역과 일자리 종류에 따라 거주지가 갈립니다.",
+   "words": [
+    {
+     "vi": "nam",
+     "ko": "남성",
+     "kr_read": "남",
+     "emoji": "👨",
+     "en": "a man standing and smiling",
+     "tones": [
+      {
+       "syl": "nam",
+       "name": "ngang",
+       "ko": "평평하게 그대로",
+       "shape": "—"
+      }
+     ],
+     "img": "n-nam.webp"
+    },
+    {
+     "vi": "nữ",
+     "ko": "여성",
+     "kr_read": "느",
+     "emoji": "👩",
+     "en": "a woman standing and smiling",
+     "tones": [
+      {
+       "syl": "nữ",
+       "name": "ngã",
+       "ko": "끊었다 올림",
+       "shape": "∿"
+      }
+     ],
+     "img": "n-nu.webp"
+    },
+    {
+     "vi": "công nhân",
+     "ko": "근로자",
+     "kr_read": "꽁 년",
+     "emoji": "👷",
+     "en": "a factory worker wearing a hard hat",
+     "tones": [
+      {
+       "syl": "công",
+       "name": "ngang",
+       "ko": "평평하게 그대로",
+       "shape": "—"
+      },
+      {
+       "syl": "nhân",
+       "name": "ngang",
+       "ko": "평평하게 그대로",
+       "shape": "—"
+      }
+     ],
+     "img": "n-cong-nhan.webp"
+    },
+    {
+     "vi": "sinh viên",
+     "ko": "대학생",
+     "kr_read": "씬 비엔",
+     "emoji": "🎓",
+     "en": "a college student holding books",
+     "tones": [
+      {
+       "syl": "sinh",
+       "name": "ngang",
+       "ko": "평평하게 그대로",
+       "shape": "—"
+      },
+      {
+       "syl": "viên",
+       "name": "ngang",
+       "ko": "평평하게 그대로",
+       "shape": "—"
+      }
+     ],
+     "img": "n-sinh-vien.webp"
+    },
+    {
+     "vi": "nơi",
+     "ko": "곳",
+     "kr_read": "너이",
+     "emoji": "",
+     "en": "",
+     "tones": [
+      {
+       "syl": "nơi",
+       "name": "ngang",
+       "ko": "평평하게 그대로",
+       "shape": "—"
+      }
+     ]
+    },
+    {
+     "vi": "người",
+     "ko": "사람",
+     "kr_read": "응으어이",
+     "emoji": "🧑‍🤝‍🧑",
+     "en": "a group of diverse people",
+     "tones": [
+      {
+       "syl": "người",
+       "name": "huyền",
+       "ko": "낮게 내려감",
+       "shape": "＼"
+      }
+     ],
+     "img": "n-nguoi.webp"
+    }
+   ],
+   "dialog": {
+    "title": "국내 베트남인",
+    "emoji": "📰",
+    "lines": [
+     {
+      "vi": "Ở đây có nhiều công nhân không?",
+      "ko": "여기에 근로자가 많아요?",
+      "kr_read": "어 더이 꼬 니에우 꽁 년 콩",
+      "who": "A",
+      "tones": [
+       {
+        "syl": "Ở",
+        "name": "hỏi",
+        "ko": "내렸다 올림",
+        "shape": "∨"
+       },
+       {
+        "syl": "đây",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "có",
+        "name": "sắc",
+        "ko": "짧게 올라감",
+        "shape": "／"
+       },
+       {
+        "syl": "nhiều",
+        "name": "huyền",
+        "ko": "낮게 내려감",
+        "shape": "＼"
+       },
+       {
+        "syl": "công",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "nhân",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "không?",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       }
+      ],
+      "gloss": []
+     },
+     {
+      "vi": "Có, công nhân nam rất nhiều.",
+      "ko": "네, 남성 근로자가 정말 많아요.",
+      "kr_read": "꼬 꽁 년 남 젓 니에우",
+      "who": "B",
+      "tones": [
+       {
+        "syl": "Có,",
+        "name": "sắc",
+        "ko": "짧게 올라감",
+        "shape": "／"
+       },
+       {
+        "syl": "công",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "nhân",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "nam",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "rất",
+        "name": "sắc",
+        "ko": "짧게 올라감",
+        "shape": "／"
+       },
+       {
+        "syl": "nhiều.",
+        "name": "huyền",
+        "ko": "낮게 내려감",
+        "shape": "＼"
+       }
+      ],
+      "gloss": []
+     }
+    ],
+    "extra": []
+   },
+   "n": 28
+  },
+  {
    "ts": "2026-12-11",
    "day": "Nno=44731",
    "track": "news",
@@ -6455,5 +6678,5 @@
    "n": 1
   }
  ],
- "updated": "2026-12-12 20:26"
+ "updated": "2026-12-13 11:37"
 }
