@@ -1,15 +1,6 @@
 {
- "updated": "2026-12-16 00:35",
+ "updated": "2026-12-16 13:57",
  "items": [
-  {
-   "s": "인사이드비나",
-   "t": "베트남, '방한관광객' 세계 7위·동남아 2위…10월까지 51만 명 넘어 전년동기比 10%↑",
-   "u": "https://www.insidevina.com/news/articleView.html?idxno=44757",
-   "d": "12월 15일",
-   "ts": "2026-12-15",
-   "care": 20,
-   "cat": "문화"
-  },
   {
    "s": "인사이드비나",
    "t": "Vietjet's founding shareholder proposes $7.8B driverless metro across Ho Chi Minh City",
@@ -28,11 +19,19 @@
   },
   {
    "s": "인사이드비나",
-   "t": "베트남 항공사 2곳, 美보잉 항공기 대규모 구매·리스 계약 체결…럼 서기장 G20 참석 계기",
-   "u": "https://www.insidevina.com/news/articleView.html?idxno=44753",
+   "t": "베트남 총리 “다낭, 2050년 동남아 경제중심지 거듭나야”…4대 분야 투자유치 주력 주문",
+   "u": "https://www.insidevina.com/news/articleView.html?idxno=44761",
    "d": "12월 15일",
    "ts": "2026-12-15",
-   "care": 16
+   "care": 15
+  },
+  {
+   "s": "인사이드비나",
+   "t": "‘저출산고령화’ 베트남 총리 “일자리·소득·주거 대책으로 청년 결혼·출산 뒷받침할 것”",
+   "u": "https://www.insidevina.com/news/articleView.html?idxno=44754",
+   "d": "12월 15일",
+   "ts": "2026-12-15",
+   "care": 15
   },
   {
    "s": "인사이드비나",
@@ -52,20 +51,28 @@
   },
   {
    "s": "인사이드비나",
+   "t": "베트남, '방한관광객' 세계 7위·동남아 2위…10월까지 51만 명 넘어 전년동기比 10%↑",
+   "u": "https://www.insidevina.com/news/articleView.html?idxno=44757",
+   "d": "12월 15일",
+   "ts": "2026-12-15",
+   "care": 20,
+   "cat": "문화"
+  },
+  {
+   "s": "인사이드비나",
+   "t": "베트남 항공사 2곳, 美보잉 항공기 대규모 구매·리스 계약 체결…럼 서기장 G20 참석 계기",
+   "u": "https://www.insidevina.com/news/articleView.html?idxno=44753",
+   "d": "12월 15일",
+   "ts": "2026-12-15",
+   "care": 16
+  },
+  {
+   "s": "인사이드비나",
    "t": "Fursys expands business operations in Vietnam",
    "u": "https://e.vnexpress.net/news/business/fursys-expands-business-operations-in-vietnam-5155844.html",
    "d": "12월 14일",
    "ts": "2026-12-14",
    "care": 17
-  },
-  {
-   "s": "인사이드비나",
-   "t": "베트남, 내년 외래관광객 2,900만 명 유치 목표…양적 성장서 질적 성장으로",
-   "u": "https://www.insidevina.com/news/articleView.html?idxno=44748",
-   "d": "12월 14일",
-   "ts": "2026-12-14",
-   "care": 14,
-   "cat": "문화"
   },
   {
    "s": "인사이드비나",
@@ -82,6 +89,15 @@
    "d": "12월 14일",
    "ts": "2026-12-14",
    "care": 13
+  },
+  {
+   "s": "인사이드비나",
+   "t": "베트남, 내년 외래관광객 2,900만 명 유치 목표…양적 성장서 질적 성장으로",
+   "u": "https://www.insidevina.com/news/articleView.html?idxno=44748",
+   "d": "12월 14일",
+   "ts": "2026-12-14",
+   "care": 14,
+   "cat": "문화"
   },
   {
    "s": "인사이드비나",
