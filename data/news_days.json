@@ -1,6 +1,254 @@
 {
  "days": [
   {
+   "ts": "2026-12-19",
+   "day": "Nno=44775",
+   "track": "news",
+   "theme": "월급과 은행",
+   "title": "자본은 1위, 수익률은 꼴찌…롯데파이낸스베트남, 1억 동 한도 밖 리스로 우회",
+   "u": "https://www.insidevina.com/news/articleView.html?idxno=44775",
+   "cat": "경제",
+   "intro": "롯데파이낸스베트남은 자본은 1위지만 수익률이 낮다. 규제를 피해 리스와 기업금융으로 사업을 넓히고 있다.",
+   "words": [
+    {
+     "vi": "ngân hàng",
+     "ko": "은행",
+     "kr_read": "응언 항",
+     "emoji": "🏦",
+     "en": "a modern bank building",
+     "tones": [
+      {
+       "syl": "ngân",
+       "name": "ngang",
+       "ko": "평평하게 그대로",
+       "shape": "—"
+      },
+      {
+       "syl": "hàng",
+       "name": "huyền",
+       "ko": "낮게 내려감",
+       "shape": "＼"
+      }
+     ],
+     "img": "n-ngan-hang.webp"
+    },
+    {
+     "vi": "tiền",
+     "ko": "돈",
+     "kr_read": "띠엔",
+     "emoji": "💵",
+     "en": "a stack of cash bills",
+     "tones": [
+      {
+       "syl": "tiền",
+       "name": "huyền",
+       "ko": "낮게 내려감",
+       "shape": "＼"
+      }
+     ],
+     "img": "n-tien.webp"
+    },
+    {
+     "vi": "thẻ",
+     "ko": "카드",
+     "kr_read": "태",
+     "emoji": "💳",
+     "en": "a plastic credit card",
+     "tones": [
+      {
+       "syl": "thẻ",
+       "name": "hỏi",
+       "ko": "내렸다 올림",
+       "shape": "∨"
+      }
+     ],
+     "img": "n-the.webp"
+    },
+    {
+     "vi": "công ty",
+     "ko": "회사",
+     "kr_read": "꽁 띠",
+     "emoji": "🏢",
+     "en": "a modern office building",
+     "tones": [
+      {
+       "syl": "công",
+       "name": "ngang",
+       "ko": "평평하게 그대로",
+       "shape": "—"
+      },
+      {
+       "syl": "ty",
+       "name": "ngang",
+       "ko": "평평하게 그대로",
+       "shape": "—"
+      }
+     ],
+     "img": "n-cong-ty.webp"
+    },
+    {
+     "vi": "xe máy",
+     "ko": "오토바이",
+     "kr_read": "쌔 마이",
+     "emoji": "🛵",
+     "en": "a scooter motorbike",
+     "tones": [
+      {
+       "syl": "xe",
+       "name": "ngang",
+       "ko": "평평하게 그대로",
+       "shape": "—"
+      },
+      {
+       "syl": "máy",
+       "name": "sắc",
+       "ko": "짧게 올라감",
+       "shape": "／"
+      }
+     ],
+     "img": "n-xe-may.webp"
+    },
+    {
+     "vi": "ô tô",
+     "ko": "자동차",
+     "kr_read": "오 또",
+     "emoji": "🚗",
+     "en": "a modern passenger car",
+     "tones": [
+      {
+       "syl": "ô",
+       "name": "ngang",
+       "ko": "평평하게 그대로",
+       "shape": "—"
+      },
+      {
+       "syl": "tô",
+       "name": "ngang",
+       "ko": "평평하게 그대로",
+       "shape": "—"
+      }
+     ],
+     "img": "n-o-to.webp"
+    }
+   ],
+   "dialog": {
+    "title": "월급과 은행",
+    "emoji": "📰",
+    "lines": [
+     {
+      "vi": "Công ty trả lương qua ngân hàng à?",
+      "ko": "회사가 월급을 은행으로 줘요?",
+      "kr_read": "꽁 띠 짜 르엉 꽈 응언 항 아",
+      "who": "A",
+      "tones": [
+       {
+        "syl": "Công",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "ty",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "trả",
+        "name": "hỏi",
+        "ko": "내렸다 올림",
+        "shape": "∨"
+       },
+       {
+        "syl": "lương",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "qua",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "ngân",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "hàng",
+        "name": "huyền",
+        "ko": "낮게 내려감",
+        "shape": "＼"
+       },
+       {
+        "syl": "à?",
+        "name": "huyền",
+        "ko": "낮게 내려감",
+        "shape": "＼"
+       }
+      ],
+      "gloss": []
+     },
+     {
+      "vi": "Đúng rồi, trả qua thẻ ngân hàng.",
+      "ko": "맞아요, 은행 카드로 줘요.",
+      "kr_read": "둥 조이 짜 꽈 태 응언 항",
+      "who": "B",
+      "tones": [
+       {
+        "syl": "Đúng",
+        "name": "sắc",
+        "ko": "짧게 올라감",
+        "shape": "／"
+       },
+       {
+        "syl": "rồi,",
+        "name": "huyền",
+        "ko": "낮게 내려감",
+        "shape": "＼"
+       },
+       {
+        "syl": "trả",
+        "name": "hỏi",
+        "ko": "내렸다 올림",
+        "shape": "∨"
+       },
+       {
+        "syl": "qua",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "thẻ",
+        "name": "hỏi",
+        "ko": "내렸다 올림",
+        "shape": "∨"
+       },
+       {
+        "syl": "ngân",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "hàng.",
+        "name": "huyền",
+        "ko": "낮게 내려감",
+        "shape": "＼"
+       }
+      ],
+      "gloss": []
+     }
+    ],
+    "extra": []
+   },
+   "n": 31
+  },
+  {
    "ts": "2026-12-18",
    "day": "Nno=44746",
    "track": "news",
@@ -240,7 +488,7 @@
     ],
     "extra": []
    },
-   "n": 31
+   "n": 30
   },
   {
    "ts": "2026-12-18",
@@ -469,7 +717,7 @@
     ],
     "extra": []
    },
-   "n": 30
+   "n": 29
   },
   {
    "ts": "2026-12-18",
@@ -690,7 +938,7 @@
     ],
     "extra": []
    },
-   "n": 29
+   "n": 28
   },
   {
    "ts": "2026-12-18",
@@ -926,7 +1174,7 @@
     ],
     "extra": []
    },
-   "n": 28
+   "n": 27
   },
   {
    "ts": "2026-12-18",
@@ -1160,7 +1408,7 @@
     ],
     "extra": []
    },
-   "n": 27
+   "n": 26
   },
   {
    "ts": "2026-12-18",
@@ -1401,7 +1649,7 @@
     ],
     "extra": []
    },
-   "n": 26
+   "n": 25
   },
   {
    "ts": "2026-12-18",
@@ -1619,7 +1867,7 @@
     ],
     "extra": []
    },
-   "n": 25
+   "n": 24
   },
   {
    "ts": "2026-12-17",
@@ -1855,7 +2103,7 @@
     ],
     "extra": []
    },
-   "n": 24
+   "n": 23
   },
   {
    "ts": "2026-12-17",
@@ -2067,7 +2315,7 @@
     ],
     "extra": []
    },
-   "n": 23
+   "n": 22
   },
   {
    "ts": "2026-12-17",
@@ -2309,7 +2557,7 @@
     ],
     "extra": []
    },
-   "n": 22
+   "n": 21
   },
   {
    "ts": "2026-12-17",
@@ -2521,7 +2769,7 @@
     ],
     "extra": []
    },
-   "n": 21
+   "n": 20
   },
   {
    "ts": "2026-12-17",
@@ -2775,7 +3023,7 @@
     ],
     "extra": []
    },
-   "n": 20
+   "n": 19
   },
   {
    "ts": "2026-12-17",
@@ -3011,7 +3259,7 @@
     ],
     "extra": []
    },
-   "n": 19
+   "n": 18
   },
   {
    "ts": "2026-12-16",
@@ -3271,7 +3519,7 @@
     ],
     "extra": []
    },
-   "n": 18
+   "n": 17
   },
   {
    "ts": "2026-12-16",
@@ -3513,7 +3761,7 @@
     ],
     "extra": []
    },
-   "n": 17
+   "n": 16
   },
   {
    "ts": "2026-12-16",
@@ -3734,7 +3982,7 @@
     ],
     "extra": []
    },
-   "n": 16
+   "n": 15
   },
   {
    "ts": "2026-12-16",
@@ -3975,7 +4223,7 @@
     ],
     "extra": []
    },
-   "n": 15
+   "n": 14
   },
   {
    "ts": "2026-12-16",
@@ -4198,7 +4446,7 @@
     ],
     "extra": []
    },
-   "n": 14
+   "n": 13
   },
   {
    "ts": "2026-12-16",
@@ -4446,7 +4694,7 @@
     ],
     "extra": []
    },
-   "n": 13
+   "n": 12
   },
   {
    "ts": "2026-12-16",
@@ -4687,7 +4935,7 @@
     ],
     "extra": []
    },
-   "n": 12
+   "n": 11
   },
   {
    "ts": "2026-12-15",
@@ -4935,7 +5183,7 @@
     ],
     "extra": []
    },
-   "n": 11
+   "n": 10
   },
   {
    "ts": "2026-12-15",
@@ -5159,7 +5407,7 @@
     ],
     "extra": []
    },
-   "n": 10
+   "n": 9
   },
   {
    "ts": "2026-12-15",
@@ -5388,7 +5636,7 @@
     ],
     "extra": []
    },
-   "n": 9
+   "n": 8
   },
   {
    "ts": "2026-12-15",
@@ -5636,7 +5884,7 @@
     ],
     "extra": []
    },
-   "n": 8
+   "n": 7
   },
   {
    "ts": "2026-12-15",
@@ -5854,7 +6102,7 @@
     ],
     "extra": []
    },
-   "n": 7
+   "n": 6
   },
   {
    "ts": "2026-12-14",
@@ -6084,7 +6332,7 @@
     ],
     "extra": []
    },
-   "n": 6
+   "n": 5
   },
   {
    "ts": "2026-12-14",
@@ -6325,7 +6573,7 @@
     ],
     "extra": []
    },
-   "n": 5
+   "n": 4
   },
   {
    "ts": "2026-12-14",
@@ -6560,7 +6808,7 @@
     ],
     "extra": []
    },
-   "n": 4
+   "n": 3
   },
   {
    "ts": "2026-12-14",
@@ -6826,7 +7074,7 @@
     ],
     "extra": []
    },
-   "n": 3
+   "n": 2
   },
   {
    "ts": "2026-12-14",
@@ -7080,231 +7328,8 @@
     ],
     "extra": []
    },
-   "n": 2
-  },
-  {
-   "ts": "2026-12-12",
-   "day": "Nno=44725",
-   "track": "news",
-   "theme": "국내 베트남인",
-   "title": "[베트남 돋보기] 한국에 사는 베트남 여성과 남성은 어느 지역에 많을까?",
-   "u": "https://www.insidevina.com/news/articleView.html?idxno=44725",
-   "cat": "경제",
-   "intro": "한국 내 베트남인은 남녀 비율이 비슷합니다. 지역과 일자리 종류에 따라 거주지가 갈립니다.",
-   "words": [
-    {
-     "vi": "nam",
-     "ko": "남성",
-     "kr_read": "남",
-     "emoji": "👨",
-     "en": "a man standing and smiling",
-     "tones": [
-      {
-       "syl": "nam",
-       "name": "ngang",
-       "ko": "평평하게 그대로",
-       "shape": "—"
-      }
-     ],
-     "img": "n-nam.webp"
-    },
-    {
-     "vi": "nữ",
-     "ko": "여성",
-     "kr_read": "느",
-     "emoji": "👩",
-     "en": "a woman standing and smiling",
-     "tones": [
-      {
-       "syl": "nữ",
-       "name": "ngã",
-       "ko": "끊었다 올림",
-       "shape": "∿"
-      }
-     ],
-     "img": "n-nu.webp"
-    },
-    {
-     "vi": "công nhân",
-     "ko": "근로자",
-     "kr_read": "꽁 년",
-     "emoji": "👷",
-     "en": "a factory worker wearing a hard hat",
-     "tones": [
-      {
-       "syl": "công",
-       "name": "ngang",
-       "ko": "평평하게 그대로",
-       "shape": "—"
-      },
-      {
-       "syl": "nhân",
-       "name": "ngang",
-       "ko": "평평하게 그대로",
-       "shape": "—"
-      }
-     ],
-     "img": "n-cong-nhan.webp"
-    },
-    {
-     "vi": "sinh viên",
-     "ko": "대학생",
-     "kr_read": "씬 비엔",
-     "emoji": "🎓",
-     "en": "a college student holding books",
-     "tones": [
-      {
-       "syl": "sinh",
-       "name": "ngang",
-       "ko": "평평하게 그대로",
-       "shape": "—"
-      },
-      {
-       "syl": "viên",
-       "name": "ngang",
-       "ko": "평평하게 그대로",
-       "shape": "—"
-      }
-     ],
-     "img": "n-sinh-vien.webp"
-    },
-    {
-     "vi": "nơi",
-     "ko": "곳",
-     "kr_read": "너이",
-     "emoji": "",
-     "en": "",
-     "tones": [
-      {
-       "syl": "nơi",
-       "name": "ngang",
-       "ko": "평평하게 그대로",
-       "shape": "—"
-      }
-     ]
-    },
-    {
-     "vi": "người",
-     "ko": "사람",
-     "kr_read": "응으어이",
-     "emoji": "🧑‍🤝‍🧑",
-     "en": "a group of diverse people",
-     "tones": [
-      {
-       "syl": "người",
-       "name": "huyền",
-       "ko": "낮게 내려감",
-       "shape": "＼"
-      }
-     ],
-     "img": "n-nguoi.webp"
-    }
-   ],
-   "dialog": {
-    "title": "국내 베트남인",
-    "emoji": "📰",
-    "lines": [
-     {
-      "vi": "Ở đây có nhiều công nhân không?",
-      "ko": "여기에 근로자가 많아요?",
-      "kr_read": "어 더이 꼬 니에우 꽁 년 콩",
-      "who": "A",
-      "tones": [
-       {
-        "syl": "Ở",
-        "name": "hỏi",
-        "ko": "내렸다 올림",
-        "shape": "∨"
-       },
-       {
-        "syl": "đây",
-        "name": "ngang",
-        "ko": "평평하게 그대로",
-        "shape": "—"
-       },
-       {
-        "syl": "có",
-        "name": "sắc",
-        "ko": "짧게 올라감",
-        "shape": "／"
-       },
-       {
-        "syl": "nhiều",
-        "name": "huyền",
-        "ko": "낮게 내려감",
-        "shape": "＼"
-       },
-       {
-        "syl": "công",
-        "name": "ngang",
-        "ko": "평평하게 그대로",
-        "shape": "—"
-       },
-       {
-        "syl": "nhân",
-        "name": "ngang",
-        "ko": "평평하게 그대로",
-        "shape": "—"
-       },
-       {
-        "syl": "không?",
-        "name": "ngang",
-        "ko": "평평하게 그대로",
-        "shape": "—"
-       }
-      ],
-      "gloss": []
-     },
-     {
-      "vi": "Có, công nhân nam rất nhiều.",
-      "ko": "네, 남성 근로자가 정말 많아요.",
-      "kr_read": "꼬 꽁 년 남 젓 니에우",
-      "who": "B",
-      "tones": [
-       {
-        "syl": "Có,",
-        "name": "sắc",
-        "ko": "짧게 올라감",
-        "shape": "／"
-       },
-       {
-        "syl": "công",
-        "name": "ngang",
-        "ko": "평평하게 그대로",
-        "shape": "—"
-       },
-       {
-        "syl": "nhân",
-        "name": "ngang",
-        "ko": "평평하게 그대로",
-        "shape": "—"
-       },
-       {
-        "syl": "nam",
-        "name": "ngang",
-        "ko": "평평하게 그대로",
-        "shape": "—"
-       },
-       {
-        "syl": "rất",
-        "name": "sắc",
-        "ko": "짧게 올라감",
-        "shape": "／"
-       },
-       {
-        "syl": "nhiều.",
-        "name": "huyền",
-        "ko": "낮게 내려감",
-        "shape": "＼"
-       }
-      ],
-      "gloss": []
-     }
-    ],
-    "extra": []
-   },
    "n": 1
   }
  ],
- "updated": "2026-12-19 10:05"
+ "updated": "2026-12-20 00:58"
 }
