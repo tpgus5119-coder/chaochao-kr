@@ -240,7 +240,7 @@
     ],
     "extra": []
    },
-   "n": 29
+   "n": 31
   },
   {
    "ts": "2026-12-18",
@@ -469,7 +469,7 @@
     ],
     "extra": []
    },
-   "n": 28
+   "n": 30
   },
   {
    "ts": "2026-12-18",
@@ -690,7 +690,7 @@
     ],
     "extra": []
    },
-   "n": 27
+   "n": 29
   },
   {
    "ts": "2026-12-18",
@@ -926,7 +926,7 @@
     ],
     "extra": []
    },
-   "n": 26
+   "n": 28
   },
   {
    "ts": "2026-12-18",
@@ -1150,6 +1150,465 @@
        },
        {
         "syl": "tiếng.",
+        "name": "sắc",
+        "ko": "짧게 올라감",
+        "shape": "／"
+       }
+      ],
+      "gloss": []
+     }
+    ],
+    "extra": []
+   },
+   "n": 27
+  },
+  {
+   "ts": "2026-12-18",
+   "day": "Nno=44786",
+   "track": "news",
+   "theme": "고속철도 착공",
+   "title": "베트남 ‘북남고속철’ 착공시점 ‘2028→2027년 말’ 1년 단축 추진…컨소시엄에 검토 요청",
+   "u": "https://www.insidevina.com/news/articleView.html?idxno=44786",
+   "cat": "정치",
+   "intro": "베트남이 북남고속철도 착공을 앞당긴다. 2027년 말 조기 착공을 추진 중이다.",
+   "words": [
+    {
+     "vi": "đường sắt",
+     "ko": "철도",
+     "kr_read": "드엉 쌋",
+     "emoji": "🛤️",
+     "en": "railway tracks stretching into distance",
+     "tones": [
+      {
+       "syl": "đường",
+       "name": "huyền",
+       "ko": "낮게 내려감",
+       "shape": "＼"
+      },
+      {
+       "syl": "sắt",
+       "name": "sắc",
+       "ko": "짧게 올라감",
+       "shape": "／"
+      }
+     ],
+     "img": "n-duong-sat.webp"
+    },
+    {
+     "vi": "thành phố",
+     "ko": "도시",
+     "kr_read": "타인 포",
+     "emoji": "🏙️",
+     "en": "a city skyline with tall buildings",
+     "tones": [
+      {
+       "syl": "thành",
+       "name": "huyền",
+       "ko": "낮게 내려감",
+       "shape": "＼"
+      },
+      {
+       "syl": "phố",
+       "name": "sắc",
+       "ko": "짧게 올라감",
+       "shape": "／"
+      }
+     ],
+     "img": "n-thanh-pho.webp"
+    },
+    {
+     "vi": "thời gian",
+     "ko": "시간",
+     "kr_read": "터이 잔",
+     "emoji": "⏰",
+     "en": "a round wall clock showing time",
+     "tones": [
+      {
+       "syl": "thời",
+       "name": "huyền",
+       "ko": "낮게 내려감",
+       "shape": "＼"
+      },
+      {
+       "syl": "gian",
+       "name": "ngang",
+       "ko": "평평하게 그대로",
+       "shape": "—"
+      }
+     ],
+     "img": "n-thoi-gian.webp"
+    },
+    {
+     "vi": "kế hoạch",
+     "ko": "계획",
+     "kr_read": "께 호악",
+     "emoji": "",
+     "en": "",
+     "tones": [
+      {
+       "syl": "kế",
+       "name": "sắc",
+       "ko": "짧게 올라감",
+       "shape": "／"
+      },
+      {
+       "syl": "hoạch",
+       "name": "nặng",
+       "ko": "짧고 무겁게",
+       "shape": "↓"
+      }
+     ]
+    },
+    {
+     "vi": "tàu hỏa",
+     "ko": "기차",
+     "kr_read": "따우 호아",
+     "emoji": "🚆",
+     "en": "a modern passenger train on tracks",
+     "tones": [
+      {
+       "syl": "tàu",
+       "name": "huyền",
+       "ko": "낮게 내려감",
+       "shape": "＼"
+      },
+      {
+       "syl": "hỏa",
+       "name": "hỏi",
+       "ko": "내렸다 올림",
+       "shape": "∨"
+      }
+     ],
+     "img": "n-tau-hoa.webp"
+    },
+    {
+     "vi": "nhà ga",
+     "ko": "기차역",
+     "kr_read": "냐 가",
+     "emoji": "🚉",
+     "en": "a modern train station platform",
+     "tones": [
+      {
+       "syl": "nhà",
+       "name": "huyền",
+       "ko": "낮게 내려감",
+       "shape": "＼"
+      },
+      {
+       "syl": "ga",
+       "name": "ngang",
+       "ko": "평평하게 그대로",
+       "shape": "—"
+      }
+     ],
+     "img": "n-nha-ga.webp"
+    }
+   ],
+   "dialog": {
+    "title": "고속철도 착공",
+    "emoji": "📰",
+    "lines": [
+     {
+      "vi": "Đi tàu này có nhanh không?",
+      "ko": "이 기차 타면 빨라요?",
+      "kr_read": "디 따우 나이 꼬 나인 콩",
+      "who": "A",
+      "tones": [
+       {
+        "syl": "Đi",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "tàu",
+        "name": "huyền",
+        "ko": "낮게 내려감",
+        "shape": "＼"
+       },
+       {
+        "syl": "này",
+        "name": "huyền",
+        "ko": "낮게 내려감",
+        "shape": "＼"
+       },
+       {
+        "syl": "có",
+        "name": "sắc",
+        "ko": "짧게 올라감",
+        "shape": "／"
+       },
+       {
+        "syl": "nhanh",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "không?",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       }
+      ],
+      "gloss": []
+     },
+     {
+      "vi": "Nhanh lắm, đi lại rất tiện.",
+      "ko": "아주 빨라요, 오가기 정말 편해요.",
+      "kr_read": "나인 람 디 라이 젓 띠엔",
+      "who": "B",
+      "tones": [
+       {
+        "syl": "Nhanh",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "lắm,",
+        "name": "sắc",
+        "ko": "짧게 올라감",
+        "shape": "／"
+       },
+       {
+        "syl": "đi",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "lại",
+        "name": "nặng",
+        "ko": "짧고 무겁게",
+        "shape": "↓"
+       },
+       {
+        "syl": "rất",
+        "name": "sắc",
+        "ko": "짧게 올라감",
+        "shape": "／"
+       },
+       {
+        "syl": "tiện.",
+        "name": "nặng",
+        "ko": "짧고 무겁게",
+        "shape": "↓"
+       }
+      ],
+      "gloss": []
+     }
+    ],
+    "extra": []
+   },
+   "n": 26
+  },
+  {
+   "ts": "2026-12-18",
+   "day": "Nno=44788",
+   "track": "news",
+   "theme": "계피 수출",
+   "title": "‘세계 1위’ 베트남, 계피 수출 호조…11월까지 3억 달러 돌파 작년 전체 수출액 상회",
+   "u": "https://www.insidevina.com/news/articleView.html?idxno=44788",
+   "cat": "경제",
+   "intro": "베트남 계피 수출액이 11월에 이미 3억 달러를 넘었습니다. 수출 단가가 오르며 작년 전체 실적을 뛰어넘었습니다.",
+   "words": [
+    {
+     "vi": "quế",
+     "ko": "계피",
+     "kr_read": "꾸에",
+     "emoji": "🪵",
+     "en": "cinnamon sticks tied together with a string",
+     "tones": [
+      {
+       "syl": "quế",
+       "name": "sắc",
+       "ko": "짧게 올라감",
+       "shape": "／"
+      }
+     ],
+     "img": "n-que.webp"
+    },
+    {
+     "vi": "xuất khẩu",
+     "ko": "수출하다",
+     "kr_read": "쑤엇 커우",
+     "emoji": "🚢",
+     "en": "a cargo container ship loaded with goods",
+     "tones": [
+      {
+       "syl": "xuất",
+       "name": "sắc",
+       "ko": "짧게 올라감",
+       "shape": "／"
+      },
+      {
+       "syl": "khẩu",
+       "name": "hỏi",
+       "ko": "내렸다 올림",
+       "shape": "∨"
+      }
+     ],
+     "img": "n-xuat-khau.webp"
+    },
+    {
+     "vi": "giá",
+     "ko": "가격",
+     "kr_read": "자",
+     "emoji": "🏷️",
+     "en": "a price tag on a product",
+     "tones": [
+      {
+       "syl": "giá",
+       "name": "sắc",
+       "ko": "짧게 올라감",
+       "shape": "／"
+      }
+     ],
+     "img": "n-gia.webp"
+    },
+    {
+     "vi": "thế giới",
+     "ko": "세계",
+     "kr_read": "테 저이",
+     "emoji": "🌍",
+     "en": "a blue and green globe of the earth",
+     "tones": [
+      {
+       "syl": "thế",
+       "name": "sắc",
+       "ko": "짧게 올라감",
+       "shape": "／"
+      },
+      {
+       "syl": "giới",
+       "name": "sắc",
+       "ko": "짧게 올라감",
+       "shape": "／"
+      }
+     ],
+     "img": "n-the-gioi.webp"
+    },
+    {
+     "vi": "cây",
+     "ko": "나무",
+     "kr_read": "꺼이",
+     "emoji": "🌳",
+     "en": "a tall green tree in a field",
+     "tones": [
+      {
+       "syl": "cây",
+       "name": "ngang",
+       "ko": "평평하게 그대로",
+       "shape": "—"
+      }
+     ],
+     "img": "n-cay.webp"
+    },
+    {
+     "vi": "thuốc",
+     "ko": "약",
+     "kr_read": "투옥",
+     "emoji": "💊",
+     "en": "medical pills and capsules on a table",
+     "tones": [
+      {
+       "syl": "thuốc",
+       "name": "sắc",
+       "ko": "짧게 올라감",
+       "shape": "／"
+      }
+     ],
+     "img": "n-thuoc.webp"
+    }
+   ],
+   "dialog": {
+    "title": "계피 수출",
+    "emoji": "📰",
+    "lines": [
+     {
+      "vi": "Giá quế năm nay thế nào?",
+      "ko": "올해 계피 가격은 어때요?",
+      "kr_read": "자 꾸에 남 나이 테 나오",
+      "who": "A",
+      "tones": [
+       {
+        "syl": "Giá",
+        "name": "sắc",
+        "ko": "짧게 올라감",
+        "shape": "／"
+       },
+       {
+        "syl": "quế",
+        "name": "sắc",
+        "ko": "짧게 올라감",
+        "shape": "／"
+       },
+       {
+        "syl": "năm",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "nay",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "thế",
+        "name": "sắc",
+        "ko": "짧게 올라감",
+        "shape": "／"
+       },
+       {
+        "syl": "nào?",
+        "name": "huyền",
+        "ko": "낮게 내려감",
+        "shape": "＼"
+       }
+      ],
+      "gloss": []
+     },
+     {
+      "vi": "Giá tăng cao hơn năm ngoái.",
+      "ko": "작년보다 가격이 많이 올랐어요.",
+      "kr_read": "자 땅 까오 헌 남 응오아이",
+      "who": "B",
+      "tones": [
+       {
+        "syl": "Giá",
+        "name": "sắc",
+        "ko": "짧게 올라감",
+        "shape": "／"
+       },
+       {
+        "syl": "tăng",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "cao",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "hơn",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "năm",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "ngoái.",
         "name": "sắc",
         "ko": "짧게 올라감",
         "shape": "／"
@@ -6847,5 +7306,5 @@
    "n": 1
   }
  ],
- "updated": "2026-12-19 02:00"
+ "updated": "2026-12-19 10:05"
 }
