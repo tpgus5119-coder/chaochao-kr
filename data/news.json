@@ -1,6 +1,71 @@
 {
- "updated": "2026-12-21 09:35",
+ "updated": "2026-12-22 05:04",
  "items": [
+  {
+   "s": "인사이드비나",
+   "t": "베트남 건설界, ‘사회·임대주택’ 등 중저가 시장 속속 진출…빈그룹·베카멕스 등",
+   "u": "https://www.insidevina.com/news/articleView.html?idxno=44797",
+   "d": "12월 21일",
+   "ts": "2026-12-21",
+   "care": 19
+  },
+  {
+   "s": "인사이드비나",
+   "t": "‘세계 최고 고기수프 100선’에 베트남 음식 4종…테이스트아틀라스",
+   "u": "https://www.insidevina.com/news/articleView.html?idxno=44803",
+   "d": "12월 21일",
+   "ts": "2026-12-21",
+   "care": 19,
+   "cat": "문화"
+  },
+  {
+   "s": "인사이드비나",
+   "t": "Aeon Vietnam opens new supermarket in HCM's Thao Dien neighborhood",
+   "u": "https://e.vnexpress.net/news/business/aeon-vietnam-opens-new-supermarket-in-hcm-s-thao-dien-neighborhood-5158482.html",
+   "d": "12월 21일",
+   "ts": "2026-12-21",
+   "care": 17
+  },
+  {
+   "s": "인사이드비나",
+   "t": "베트남, 非은행 금융사 소비자 대출한도 4배 상향 추진…1인당 1억→4억 동",
+   "u": "https://www.insidevina.com/news/articleView.html?idxno=44795",
+   "d": "12월 21일",
+   "ts": "2026-12-21",
+   "care": 16
+  },
+  {
+   "s": "인사이드비나",
+   "t": "베트남, 올해 대졸 신입 초봉은 월 800만~1,200만 동…건설업 2,000만 동 ‘최고’",
+   "u": "https://www.insidevina.com/news/articleView.html?idxno=44794",
+   "d": "12월 21일",
+   "ts": "2026-12-21",
+   "care": 15
+  },
+  {
+   "s": "인사이드비나",
+   "t": "Vietnam trade projected to hit record $1.25 trillion this year",
+   "u": "https://e.vnexpress.net/news/business/economy/vietnam-trade-projected-to-hit-record-1-25-trillion-this-year-5158537.html",
+   "d": "12월 21일",
+   "ts": "2026-12-21",
+   "care": 14
+  },
+  {
+   "s": "인사이드비나",
+   "t": "호치민시, 취약계층 주거 임대료 지원 추진…5년간 3.8조 동 투입",
+   "u": "https://www.insidevina.com/news/articleView.html?idxno=44796",
+   "d": "12월 21일",
+   "ts": "2026-12-21",
+   "care": 13
+  },
+  {
+   "s": "인사이드비나",
+   "t": "베트남 ‘롱탄신공항’ 개항 ‘12월→내년 10월’ 연기 전망…인프라 미비·시험시간 부족 등",
+   "u": "https://www.insidevina.com/news/articleView.html?idxno=44793",
+   "d": "12월 21일",
+   "ts": "2026-12-21",
+   "care": 13
+  },
   {
    "s": "인사이드비나",
    "t": "Vietnamese business owners turn to AI agents to run their companies",
@@ -403,72 +468,6 @@
    "d": "12월 15일",
    "ts": "2026-12-15",
    "care": 16
-  },
-  {
-   "s": "인사이드비나",
-   "t": "Fursys expands business operations in Vietnam",
-   "u": "https://e.vnexpress.net/news/business/fursys-expands-business-operations-in-vietnam-5155844.html",
-   "d": "12월 14일",
-   "ts": "2026-12-14",
-   "care": 17
-  },
-  {
-   "s": "인사이드비나",
-   "t": "Vietnamese airlines sign multibillion-dollar deals for US jets",
-   "u": "https://e.vnexpress.net/news/business/economy/vietnamese-airlines-sign-multibillion-dollar-deals-for-us-jets-5155978.html",
-   "d": "12월 14일",
-   "ts": "2026-12-14",
-   "care": 13
-  },
-  {
-   "s": "인사이드비나",
-   "t": "St. Paul American School Hanoi awards scholarships for graduates entering QS top 50 universities",
-   "u": "https://e.vnexpress.net/news/news/education/st-paul-american-school-hanoi-awards-scholarships-for-graduates-entering-qs-top-50-universities-5152327.html",
-   "d": "12월 14일",
-   "ts": "2026-12-14",
-   "care": 13
-  },
-  {
-   "s": "인사이드비나",
-   "t": "베트남, 내년 외래관광객 2,900만 명 유치 목표…양적 성장서 질적 성장으로",
-   "u": "https://www.insidevina.com/news/articleView.html?idxno=44748",
-   "d": "12월 14일",
-   "ts": "2026-12-14",
-   "care": 14,
-   "cat": "문화"
-  },
-  {
-   "s": "인사이드비나",
-   "t": "[베트남 주간 이슈] 美 관세 리스크 끝물? ‘20% 방어’ 기대감…95조 북남고속철·LNG·메트로 등 대형 인프라에 한국 기업 속속 합류",
-   "u": "https://www.insidevina.com/news/articleView.html?idxno=44752",
-   "d": "12월 14일",
-   "ts": "2026-12-14",
-   "care": 15
-  },
-  {
-   "s": "인사이드비나",
-   "t": "베트남 최대 승차공유社 GSM, 내년부터 음식배달 서비스 잠정 중단…출시 1년 반 만",
-   "u": "https://www.insidevina.com/news/articleView.html?idxno=44751",
-   "d": "12월 14일",
-   "ts": "2026-12-14",
-   "care": 15,
-   "cat": "문화"
-  },
-  {
-   "s": "인사이드비나",
-   "t": "하노이 ‘2026년 베트남 국제방산전시회’ 성황리 폐막…관람객 70만 명 육박",
-   "u": "https://www.insidevina.com/news/articleView.html?idxno=44747",
-   "d": "12월 14일",
-   "ts": "2026-12-14",
-   "care": 14
-  },
-  {
-   "s": "인사이드비나",
-   "t": "베트남 최남단 까마우공항, 재개장 ‘12월 18일→24일’ 또 연기",
-   "u": "https://www.insidevina.com/news/articleView.html?idxno=44749",
-   "d": "12월 14일",
-   "ts": "2026-12-14",
-   "care": 13
   }
  ]
 }
