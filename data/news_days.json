@@ -226,7 +226,7 @@
     ],
     "extra": []
    },
-   "n": 34
+   "n": 35
   },
   {
    "ts": "2026-12-22",
@@ -466,7 +466,7 @@
     ],
     "extra": []
    },
-   "n": 33
+   "n": 34
   },
   {
    "ts": "2026-12-22",
@@ -707,7 +707,7 @@
     ],
     "extra": []
    },
-   "n": 32
+   "n": 33
   },
   {
    "ts": "2026-12-22",
@@ -947,7 +947,7 @@
     ],
     "extra": []
    },
-   "n": 31
+   "n": 32
   },
   {
    "ts": "2026-12-22",
@@ -1182,6 +1182,248 @@
         "name": "ngang",
         "ko": "평평하게 그대로",
         "shape": "—"
+       }
+      ],
+      "gloss": []
+     }
+    ],
+    "extra": []
+   },
+   "n": 31
+  },
+  {
+   "ts": "2026-12-22",
+   "day": "Nno=44807",
+   "track": "news",
+   "theme": "공장 전기",
+   "title": "베트남 부총리 “내년 안정적 전력 공급 총력, 전기료 인하 노력해야” 촉구",
+   "u": "https://www.insidevina.com/news/articleView.html?idxno=44807",
+   "cat": "정치",
+   "intro": "베트남 정부가 내년 안정적인 전력 공급과 전기료 인하를 촉구했습니다. 폭염과 수력발전 감소에 대응해 공장 전력 안정을 최우선 과제로 삼았습니다.",
+   "words": [
+    {
+     "vi": "điện",
+     "ko": "전기",
+     "kr_read": "디엔",
+     "emoji": "⚡",
+     "en": "a glowing yellow lightning bolt icon",
+     "tones": [
+      {
+       "syl": "điện",
+       "name": "nặng",
+       "ko": "짧고 무겁게",
+       "shape": "↓"
+      }
+     ],
+     "img": "n-dien.webp"
+    },
+    {
+     "vi": "an toàn",
+     "ko": "안전",
+     "kr_read": "안 또안",
+     "emoji": "🛡️",
+     "en": "a shiny metal safety shield icon",
+     "tones": [
+      {
+       "syl": "an",
+       "name": "ngang",
+       "ko": "평평하게 그대로",
+       "shape": "—"
+      },
+      {
+       "syl": "toàn",
+       "name": "huyền",
+       "ko": "낮게 내려감",
+       "shape": "＼"
+      }
+     ],
+     "img": "n-an-toan.webp"
+    },
+    {
+     "vi": "nước",
+     "ko": "물",
+     "kr_read": "느억",
+     "emoji": "💧",
+     "en": "a clear blue drop of water",
+     "tones": [
+      {
+       "syl": "nước",
+       "name": "sắc",
+       "ko": "짧게 올라감",
+       "shape": "／"
+      }
+     ],
+     "img": "n-nuoc.webp"
+    },
+    {
+     "vi": "cúp điện",
+     "ko": "정전",
+     "kr_read": "꿉 디엔",
+     "emoji": "🔌",
+     "en": "an unplugged power cable hanging in air",
+     "tones": [
+      {
+       "syl": "cúp",
+       "name": "sắc",
+       "ko": "짧게 올라감",
+       "shape": "／"
+      },
+      {
+       "syl": "điện",
+       "name": "nặng",
+       "ko": "짧고 무겁게",
+       "shape": "↓"
+      }
+     ],
+     "img": "n-cup-dien.webp"
+    },
+    {
+     "vi": "nhà máy",
+     "ko": "공장",
+     "kr_read": "냐 마이",
+     "emoji": "🏭",
+     "en": "a modern factory building exterior",
+     "tones": [
+      {
+       "syl": "nhà",
+       "name": "huyền",
+       "ko": "낮게 내려감",
+       "shape": "＼"
+      },
+      {
+       "syl": "máy",
+       "name": "sắc",
+       "ko": "짧게 올라감",
+       "shape": "／"
+      }
+     ],
+     "img": "n-nha-may.webp"
+    },
+    {
+     "vi": "máy",
+     "ko": "기계",
+     "kr_read": "마이",
+     "emoji": "⚙️",
+     "en": "industrial mechanical steel gears",
+     "tones": [
+      {
+       "syl": "máy",
+       "name": "sắc",
+       "ko": "짧게 올라감",
+       "shape": "／"
+      }
+     ],
+     "img": "n-may.webp"
+    }
+   ],
+   "dialog": {
+    "title": "공장 전기",
+    "emoji": "📰",
+    "lines": [
+     {
+      "vi": "Hôm nay nhà máy có cúp điện không?",
+      "ko": "오늘 공장에 정전 있나요?",
+      "kr_read": "홈 나이 냐 마이 꼬 꿉 디엔 콩",
+      "who": "A",
+      "tones": [
+       {
+        "syl": "Hôm",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "nay",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "nhà",
+        "name": "huyền",
+        "ko": "낮게 내려감",
+        "shape": "＼"
+       },
+       {
+        "syl": "máy",
+        "name": "sắc",
+        "ko": "짧게 올라감",
+        "shape": "／"
+       },
+       {
+        "syl": "có",
+        "name": "sắc",
+        "ko": "짧게 올라감",
+        "shape": "／"
+       },
+       {
+        "syl": "cúp",
+        "name": "sắc",
+        "ko": "짧게 올라감",
+        "shape": "／"
+       },
+       {
+        "syl": "điện",
+        "name": "nặng",
+        "ko": "짧고 무겁게",
+        "shape": "↓"
+       },
+       {
+        "syl": "không?",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       }
+      ],
+      "gloss": []
+     },
+     {
+      "vi": "Không, điện vẫn hoạt động bình thường.",
+      "ko": "아니요, 전기는 여전히 정상 작동해요.",
+      "kr_read": "콩 디엔 번 호앗 동 빈 트엉",
+      "who": "B",
+      "tones": [
+       {
+        "syl": "Không,",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "điện",
+        "name": "nặng",
+        "ko": "짧고 무겁게",
+        "shape": "↓"
+       },
+       {
+        "syl": "vẫn",
+        "name": "ngã",
+        "ko": "끊었다 올림",
+        "shape": "∿"
+       },
+       {
+        "syl": "hoạt",
+        "name": "nặng",
+        "ko": "짧고 무겁게",
+        "shape": "↓"
+       },
+       {
+        "syl": "động",
+        "name": "nặng",
+        "ko": "짧고 무겁게",
+        "shape": "↓"
+       },
+       {
+        "syl": "bình",
+        "name": "huyền",
+        "ko": "낮게 내려감",
+        "shape": "＼"
+       },
+       {
+        "syl": "thường.",
+        "name": "huyền",
+        "ko": "낮게 내려감",
+        "shape": "＼"
        }
       ],
       "gloss": []
@@ -8017,5 +8259,5 @@
    "n": 1
   }
  ],
- "updated": "2026-12-23 03:11"
+ "updated": "2026-12-23 10:43"
 }
