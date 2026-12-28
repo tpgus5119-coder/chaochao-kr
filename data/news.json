@@ -1,6 +1,62 @@
 {
- "updated": "2026-12-28 10:28",
+ "updated": "2026-12-29 06:20",
  "items": [
+  {
+   "s": "인사이드비나",
+   "t": "호치민시, 올해 ‘규정위반’ 외국인 2,900여 명 적발…비자만료·불법취업 등",
+   "u": "https://www.insidevina.com/news/articleView.html?idxno=44846",
+   "d": "12월 28일",
+   "ts": "2026-12-28",
+   "care": 23
+  },
+  {
+   "s": "인사이드비나",
+   "t": "베트남, 두리안 수출 ‘역대 최고치’ 中 의존도는 심화…전체 96% 육박",
+   "u": "https://www.insidevina.com/news/articleView.html?idxno=44847",
+   "d": "12월 28일",
+   "ts": "2026-12-28",
+   "care": 20
+  },
+  {
+   "s": "인사이드비나",
+   "t": "베트남 최남단 ‘까마우공항’ 1년여 확장 뒤 본격 재개장…호치민시 노선 운항 재개",
+   "u": "https://www.insidevina.com/news/articleView.html?idxno=44843",
+   "d": "12월 28일",
+   "ts": "2026-12-28",
+   "care": 19
+  },
+  {
+   "s": "인사이드비나",
+   "t": "베트남 IT업계, ‘신입사원 대신 AI’…신규 채용 잇따라 축소",
+   "u": "https://www.insidevina.com/news/articleView.html?idxno=44837",
+   "d": "12월 28일",
+   "ts": "2026-12-28",
+   "care": 16
+  },
+  {
+   "s": "인사이드비나",
+   "t": "Vietnam set to surpass Thailand as Southeast Asia’s second-largest economy by purchasing power",
+   "u": "https://e.vnexpress.net/news/business/economy/vietnam-set-to-surpass-thailand-as-southeast-asia-s-second-largest-economy-by-purchasing-power-5160229.html",
+   "d": "12월 28일",
+   "ts": "2026-12-28",
+   "care": 14
+  },
+  {
+   "s": "인사이드비나",
+   "t": "베트남, 부가세 8% 한시적 인하 조치 연말 종료…내년부터 10% 복귀",
+   "u": "https://www.insidevina.com/news/articleView.html?idxno=44839",
+   "d": "12월 28일",
+   "ts": "2026-12-28",
+   "care": 13
+  },
+  {
+   "s": "인사이드비나",
+   "t": "Vietnam welcomes record 24 million foreign visitors in 2026",
+   "u": "https://e.vnexpress.net/news/travel/vietnam-welcomes-record-24-million-foreign-visitors-in-2026-5161019.html",
+   "d": "12월 28일",
+   "ts": "2026-12-28",
+   "care": 13
+  },
   {
    "s": "인사이드비나",
    "t": "Hanoi to offer 23 days of free bus, metro rides in 2027",
@@ -403,87 +459,6 @@
    "d": "12월 22일",
    "ts": "2026-12-22",
    "care": 15
-  },
-  {
-   "s": "인사이드비나",
-   "t": "Aeon Vietnam opens new supermarket in HCM's Thao Dien neighborhood",
-   "u": "https://e.vnexpress.net/news/business/aeon-vietnam-opens-new-supermarket-in-hcm-s-thao-dien-neighborhood-5158482.html",
-   "d": "12월 21일",
-   "ts": "2026-12-21",
-   "care": 17
-  },
-  {
-   "s": "인사이드비나",
-   "t": "Vietnam trade projected to hit record $1.25 trillion this year",
-   "u": "https://e.vnexpress.net/news/business/economy/vietnam-trade-projected-to-hit-record-1-25-trillion-this-year-5158537.html",
-   "d": "12월 21일",
-   "ts": "2026-12-21",
-   "care": 14
-  },
-  {
-   "s": "인사이드비나",
-   "t": "베트남 비엣트래블항공, ‘비엣피닉스항공’으로 사명 변경…자본금 4조2,500억 동으로 증자",
-   "u": "https://www.insidevina.com/news/articleView.html?idxno=44801",
-   "d": "12월 21일",
-   "ts": "2026-12-21",
-   "care": 13
-  },
-  {
-   "s": "인사이드비나",
-   "t": "신한베트남은행, 1차 횡령 공시 한 달도 안 돼 2차 횡령…또 '내부통제' 도마",
-   "u": "https://www.insidevina.com/news/articleView.html?idxno=44798",
-   "d": "12월 21일",
-   "ts": "2026-12-21",
-   "care": 10
-  },
-  {
-   "s": "인사이드비나",
-   "t": "베트남 건설界, ‘사회·임대주택’ 등 중저가 시장 속속 진출…빈그룹·베카멕스 등",
-   "u": "https://www.insidevina.com/news/articleView.html?idxno=44797",
-   "d": "12월 21일",
-   "ts": "2026-12-21",
-   "care": 19
-  },
-  {
-   "s": "인사이드비나",
-   "t": "‘세계 최고 고기수프 100선’에 베트남 음식 4종…테이스트아틀라스",
-   "u": "https://www.insidevina.com/news/articleView.html?idxno=44803",
-   "d": "12월 21일",
-   "ts": "2026-12-21",
-   "care": 19,
-   "cat": "문화"
-  },
-  {
-   "s": "인사이드비나",
-   "t": "베트남, 非은행 금융사 소비자 대출한도 4배 상향 추진…1인당 1억→4억 동",
-   "u": "https://www.insidevina.com/news/articleView.html?idxno=44795",
-   "d": "12월 21일",
-   "ts": "2026-12-21",
-   "care": 16
-  },
-  {
-   "s": "인사이드비나",
-   "t": "베트남, 올해 대졸 신입 초봉은 월 800만~1,200만 동…건설업 2,000만 동 ‘최고’",
-   "u": "https://www.insidevina.com/news/articleView.html?idxno=44794",
-   "d": "12월 21일",
-   "ts": "2026-12-21",
-   "care": 15
-  },
-  {
-   "s": "인사이드비나",
-   "t": "호치민시, 취약계층 주거 임대료 지원 추진…5년간 3.8조 동 투입",
-   "u": "https://www.insidevina.com/news/articleView.html?idxno=44796",
-   "d": "12월 21일",
-   "ts": "2026-12-21",
-   "care": 13
-  },
-  {
-   "s": "인사이드비나",
-   "t": "베트남 ‘롱탄신공항’ 개항 ‘12월→내년 10월’ 연기 전망…인프라 미비·시험시간 부족 등",
-   "u": "https://www.insidevina.com/news/articleView.html?idxno=44793",
-   "d": "12월 21일",
-   "ts": "2026-12-21",
-   "care": 13
   }
  ]
 }
