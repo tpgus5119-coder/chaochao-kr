@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-31 03:15",
+ "updated": "2026-12-31 10:50",
  "items": [
+  {
+   "s": "인사이드비나",
+   "t": "베트남, ‘의약품·화장품’ 행정절차 대폭 간소화…전체 절차 43.5% 줄여",
+   "u": "https://www.insidevina.com/news/articleView.html?idxno=44863",
+   "d": "12월 30일",
+   "ts": "2026-12-30",
+   "care": 18
+  },
+  {
+   "s": "인사이드비나",
+   "t": "Hilton Saigon offers event spaces for business and social occasions",
+   "u": "https://e.vnexpress.net/news/travel/hilton-saigon-offers-event-spaces-for-business-and-social-occasions-5161909.html",
+   "d": "12월 30일",
+   "ts": "2026-12-30",
+   "care": 17
+  },
+  {
+   "s": "인사이드비나",
+   "t": "Da Nang villagers carry building materials up mountain to build school",
+   "u": "https://e.vnexpress.net/news/news/da-nang-villagers-carry-building-materials-up-mountain-to-build-school-5161387.html",
+   "d": "12월 30일",
+   "ts": "2026-12-30",
+   "care": 15
+  },
+  {
+   "s": "인사이드비나",
+   "t": "Stavian Industrial Metal named among Vietnam's top 100 brands",
+   "u": "https://e.vnexpress.net/news/business/stavian-industrial-metal-named-among-vietnam-s-top-100-brands-5161877.html",
+   "d": "12월 30일",
+   "ts": "2026-12-30",
+   "care": 13
+  },
+  {
+   "s": "인사이드비나",
+   "t": "베트남, 내연기관車 줄고 전기차 판매 급증…3년 사이 순수EV 판매 6배 ‘쑥’",
+   "u": "https://www.insidevina.com/news/articleView.html?idxno=44858",
+   "d": "12월 30일",
+   "ts": "2026-12-30",
+   "care": 8
+  },
   {
    "s": "인사이드비나",
    "t": "베트남, ‘중국어’ 실력자 구인 수요 급증…韓·日 앞서",
@@ -35,32 +75,8 @@
   },
   {
    "s": "인사이드비나",
-   "t": "Hilton Saigon offers event spaces for business and social occasions",
-   "u": "https://e.vnexpress.net/news/travel/hilton-saigon-offers-event-spaces-for-business-and-social-occasions-5161909.html",
-   "d": "12월 30일",
-   "ts": "2026-12-30",
-   "care": 17
-  },
-  {
-   "s": "인사이드비나",
-   "t": "Da Nang villagers carry building materials up mountain to build school",
-   "u": "https://e.vnexpress.net/news/news/da-nang-villagers-carry-building-materials-up-mountain-to-build-school-5161387.html",
-   "d": "12월 30일",
-   "ts": "2026-12-30",
-   "care": 15
-  },
-  {
-   "s": "인사이드비나",
    "t": "베트남, ‘미분양’ 아파트 재고 7만 호 돌파…1년 사이 4배 급증",
    "u": "https://www.insidevina.com/news/articleView.html?idxno=44856",
-   "d": "12월 30일",
-   "ts": "2026-12-30",
-   "care": 13
-  },
-  {
-   "s": "인사이드비나",
-   "t": "Stavian Industrial Metal named among Vietnam's top 100 brands",
-   "u": "https://e.vnexpress.net/news/business/stavian-industrial-metal-named-among-vietnam-s-top-100-brands-5161877.html",
    "d": "12월 30일",
    "ts": "2026-12-30",
    "care": 13
@@ -72,22 +88,6 @@
    "d": "12월 29일",
    "ts": "2026-12-29",
    "care": 19
-  },
-  {
-   "s": "인사이드비나",
-   "t": "Blackpink’s Jisoo dazzles in three Vietnamese designs at South Korean music festival",
-   "u": "https://e.vnexpress.net/news/life/vogue/blackpink-s-jisoo-dazzles-in-three-vietnamese-designs-at-south-korean-music-festival-5161444.html",
-   "d": "12월 29일",
-   "ts": "2026-12-29",
-   "care": 13
-  },
-  {
-   "s": "인사이드비나",
-   "t": "‘암호화폐 시범사업’ 베트남, 자국 첫 ‘가상자산거래소’ 인가",
-   "u": "https://www.insidevina.com/news/articleView.html?idxno=44854",
-   "d": "12월 29일",
-   "ts": "2026-12-29",
-   "care": 16
   },
   {
    "s": "인사이드비나",
@@ -104,6 +104,22 @@
    "d": "12월 29일",
    "ts": "2026-12-29",
    "care": 15
+  },
+  {
+   "s": "인사이드비나",
+   "t": "Blackpink’s Jisoo dazzles in three Vietnamese designs at South Korean music festival",
+   "u": "https://e.vnexpress.net/news/life/vogue/blackpink-s-jisoo-dazzles-in-three-vietnamese-designs-at-south-korean-music-festival-5161444.html",
+   "d": "12월 29일",
+   "ts": "2026-12-29",
+   "care": 13
+  },
+  {
+   "s": "인사이드비나",
+   "t": "‘암호화폐 시범사업’ 베트남, 자국 첫 ‘가상자산거래소’ 인가",
+   "u": "https://www.insidevina.com/news/articleView.html?idxno=44854",
+   "d": "12월 29일",
+   "ts": "2026-12-29",
+   "care": 16
   },
   {
    "s": "인사이드비나",
