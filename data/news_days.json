@@ -1,6 +1,458 @@
 {
  "days": [
   {
+   "ts": "2027-01-01",
+   "day": "Nno=44878",
+   "track": "news",
+   "theme": "계약서 확인",
+   "title": "한국어·베트남어 계약서, 서로 다르면 어느 쪽이 우선할까 [양원준 변호사의 리걸 비나]",
+   "u": "https://www.insidevina.com/news/articleView.html?idxno=44878",
+   "cat": "경제",
+   "intro": "이중 언어 계약서는 내용이 다르면 큰 분쟁이 됩니다. 서명하기 전에 베트남어 내용을 꼼꼼히 확인해야 합니다.",
+   "words": [
+    {
+     "vi": "hợp đồng",
+     "ko": "계약서",
+     "kr_read": "헙 동",
+     "emoji": "📄",
+     "en": "a printed business contract document on a desk",
+     "tones": [
+      {
+       "syl": "hợp",
+       "name": "nặng",
+       "ko": "짧고 무겁게",
+       "shape": "↓"
+      },
+      {
+       "syl": "đồng",
+       "name": "huyền",
+       "ko": "낮게 내려감",
+       "shape": "＼"
+      }
+     ],
+     "img": "n-hop-dong.webp"
+    },
+    {
+     "vi": "giấy tờ",
+     "ko": "서류",
+     "kr_read": "저이 떠",
+     "emoji": "📑",
+     "en": "a stack of white paper documents",
+     "tones": [
+      {
+       "syl": "giấy",
+       "name": "sắc",
+       "ko": "짧게 올라감",
+       "shape": "／"
+      },
+      {
+       "syl": "tờ",
+       "name": "huyền",
+       "ko": "낮게 내려감",
+       "shape": "＼"
+      }
+     ],
+     "img": "n-giay-to.webp"
+    },
+    {
+     "vi": "ký",
+     "ko": "서명하다",
+     "kr_read": "끼",
+     "emoji": "✍️",
+     "en": "a hand signing a paper document with a black pen",
+     "tones": [
+      {
+       "syl": "ký",
+       "name": "sắc",
+       "ko": "짧게 올라감",
+       "shape": "／"
+      }
+     ],
+     "img": "n-ky.webp"
+    },
+    {
+     "vi": "xem",
+     "ko": "보다",
+     "kr_read": "쌤",
+     "emoji": "👁️",
+     "en": "a close-up view of an open human eye",
+     "tones": [
+      {
+       "syl": "xem",
+       "name": "ngang",
+       "ko": "평평하게 그대로",
+       "shape": "—"
+      }
+     ],
+     "img": "n-xem.webp"
+    },
+    {
+     "vi": "dịch",
+     "ko": "번역하다",
+     "kr_read": "직",
+     "emoji": "",
+     "en": "",
+     "tones": [
+      {
+       "syl": "dịch",
+       "name": "nặng",
+       "ko": "짧고 무겁게",
+       "shape": "↓"
+      }
+     ]
+    },
+    {
+     "vi": "cẩn thận",
+     "ko": "꼼꼼하다",
+     "kr_read": "껀 턴",
+     "emoji": "",
+     "en": "",
+     "tones": [
+      {
+       "syl": "cẩn",
+       "name": "hỏi",
+       "ko": "내렸다 올림",
+       "shape": "∨"
+      },
+      {
+       "syl": "thận",
+       "name": "nặng",
+       "ko": "짧고 무겁게",
+       "shape": "↓"
+      }
+     ]
+    }
+   ],
+   "dialog": {
+    "title": "계약서 확인",
+    "emoji": "📰",
+    "lines": [
+     {
+      "vi": "Anh ký hợp đồng này chưa?",
+      "ko": "이 계약서에 서명하셨어요?",
+      "kr_read": "아인 끼 헙 동 나이 쯔어",
+      "who": "A",
+      "tones": [
+       {
+        "syl": "Anh",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "ký",
+        "name": "sắc",
+        "ko": "짧게 올라감",
+        "shape": "／"
+       },
+       {
+        "syl": "hợp",
+        "name": "nặng",
+        "ko": "짧고 무겁게",
+        "shape": "↓"
+       },
+       {
+        "syl": "đồng",
+        "name": "huyền",
+        "ko": "낮게 내려감",
+        "shape": "＼"
+       },
+       {
+        "syl": "này",
+        "name": "huyền",
+        "ko": "낮게 내려감",
+        "shape": "＼"
+       },
+       {
+        "syl": "chưa?",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       }
+      ],
+      "gloss": []
+     },
+     {
+      "vi": "Chưa, tôi phải đọc lại đã.",
+      "ko": "아직이요, 다시 읽어봐야 해요.",
+      "kr_read": "쯔어 또이 파이 독 라이 다",
+      "who": "B",
+      "tones": [
+       {
+        "syl": "Chưa,",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "tôi",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "phải",
+        "name": "hỏi",
+        "ko": "내렸다 올림",
+        "shape": "∨"
+       },
+       {
+        "syl": "đọc",
+        "name": "nặng",
+        "ko": "짧고 무겁게",
+        "shape": "↓"
+       },
+       {
+        "syl": "lại",
+        "name": "nặng",
+        "ko": "짧고 무겁게",
+        "shape": "↓"
+       },
+       {
+        "syl": "đã.",
+        "name": "ngã",
+        "ko": "끊었다 올림",
+        "shape": "∿"
+       }
+      ],
+      "gloss": []
+     }
+    ],
+    "extra": []
+   },
+   "n": 27
+  },
+  {
+   "ts": "2026-12-31",
+   "day": "Nno=44876",
+   "track": "news",
+   "theme": "유리 제품",
+   "title": "베트남, '유리' 수출 두 자릿수 증가세…11월까지 15억 달러 전년동기比 13.5%↑",
+   "u": "https://www.insidevina.com/news/articleView.html?idxno=44876",
+   "cat": "경제",
+   "intro": "베트남 유리 제품 수출이 13.5% 늘었다. 병과 컵 등 범용 유리 포장재가 성장을 이끌었다.",
+   "words": [
+    {
+     "vi": "thủy tinh",
+     "ko": "유리",
+     "kr_read": "투이 띤",
+     "emoji": "🪟",
+     "en": "a clear glass sheet",
+     "tones": [
+      {
+       "syl": "thủy",
+       "name": "hỏi",
+       "ko": "내렸다 올림",
+       "shape": "∨"
+      },
+      {
+       "syl": "tinh",
+       "name": "ngang",
+       "ko": "평평하게 그대로",
+       "shape": "—"
+      }
+     ],
+     "img": "n-thuy-tinh.webp"
+    },
+    {
+     "vi": "chai",
+     "ko": "병",
+     "kr_read": "짜이",
+     "emoji": "🍾",
+     "en": "a clear glass bottle",
+     "tones": [
+      {
+       "syl": "chai",
+       "name": "ngang",
+       "ko": "평평하게 그대로",
+       "shape": "—"
+      }
+     ],
+     "img": "n-chai.webp"
+    },
+    {
+     "vi": "cốc",
+     "ko": "컵",
+     "kr_read": "꼭",
+     "emoji": "🥛",
+     "en": "a glass cup on a table",
+     "tones": [
+      {
+       "syl": "cốc",
+       "name": "sắc",
+       "ko": "짧게 올라감",
+       "shape": "／"
+      }
+     ],
+     "img": "n-coc.webp"
+    },
+    {
+     "vi": "gương",
+     "ko": "거울",
+     "kr_read": "그엉",
+     "emoji": "🪞",
+     "en": "a round mirror on a wall",
+     "tones": [
+      {
+       "syl": "gương",
+       "name": "ngang",
+       "ko": "평평하게 그대로",
+       "shape": "—"
+      }
+     ],
+     "img": "n-guong.webp"
+    },
+    {
+     "vi": "nhà máy",
+     "ko": "공장",
+     "kr_read": "냐 마이",
+     "emoji": "🏭",
+     "en": "a modern factory building",
+     "tones": [
+      {
+       "syl": "nhà",
+       "name": "huyền",
+       "ko": "낮게 내려감",
+       "shape": "＼"
+      },
+      {
+       "syl": "máy",
+       "name": "sắc",
+       "ko": "짧게 올라감",
+       "shape": "／"
+      }
+     ],
+     "img": "n-nha-may.webp"
+    },
+    {
+     "vi": "xuất khẩu",
+     "ko": "수출하다",
+     "kr_read": "쑤엇 커우",
+     "emoji": "🚢",
+     "en": "a cargo ship loaded with containers",
+     "tones": [
+      {
+       "syl": "xuất",
+       "name": "sắc",
+       "ko": "짧게 올라감",
+       "shape": "／"
+      },
+      {
+       "syl": "khẩu",
+       "name": "hỏi",
+       "ko": "내렸다 올림",
+       "shape": "∨"
+      }
+     ],
+     "img": "n-xuat-khau.webp"
+    }
+   ],
+   "dialog": {
+    "title": "유리 제품",
+    "emoji": "📰",
+    "lines": [
+     {
+      "vi": "Chai thủy tinh này xuất khẩu à?",
+      "ko": "이 유리병 수출하는 거예요?",
+      "kr_read": "짜이 투이 띤 나이 쑤엇 커우 아",
+      "who": "A",
+      "tones": [
+       {
+        "syl": "Chai",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "thủy",
+        "name": "hỏi",
+        "ko": "내렸다 올림",
+        "shape": "∨"
+       },
+       {
+        "syl": "tinh",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "này",
+        "name": "huyền",
+        "ko": "낮게 내려감",
+        "shape": "＼"
+       },
+       {
+        "syl": "xuất",
+        "name": "sắc",
+        "ko": "짧게 올라감",
+        "shape": "／"
+       },
+       {
+        "syl": "khẩu",
+        "name": "hỏi",
+        "ko": "내렸다 올림",
+        "shape": "∨"
+       },
+       {
+        "syl": "à?",
+        "name": "huyền",
+        "ko": "낮게 내려감",
+        "shape": "＼"
+       }
+      ],
+      "gloss": []
+     },
+     {
+      "vi": "Vâng, xuất khẩu đi nước ngoài.",
+      "ko": "네, 해외로 수출해요.",
+      "kr_read": "벙 쑤엇 커우 디 느억 응오아이",
+      "who": "B",
+      "tones": [
+       {
+        "syl": "Vâng,",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "xuất",
+        "name": "sắc",
+        "ko": "짧게 올라감",
+        "shape": "／"
+       },
+       {
+        "syl": "khẩu",
+        "name": "hỏi",
+        "ko": "내렸다 올림",
+        "shape": "∨"
+       },
+       {
+        "syl": "đi",
+        "name": "ngang",
+        "ko": "평평하게 그대로",
+        "shape": "—"
+       },
+       {
+        "syl": "nước",
+        "name": "sắc",
+        "ko": "짧게 올라감",
+        "shape": "／"
+       },
+       {
+        "syl": "ngoài.",
+        "name": "huyền",
+        "ko": "낮게 내려감",
+        "shape": "＼"
+       }
+      ],
+      "gloss": []
+     }
+    ],
+    "extra": []
+   },
+   "n": 26
+  },
+  {
    "ts": "2026-12-31",
    "day": "Nno=44868",
    "track": "news",
@@ -237,7 +689,7 @@
     ],
     "extra": []
    },
-   "n": 26
+   "n": 25
   },
   {
    "ts": "2026-12-31",
@@ -473,7 +925,7 @@
     ],
     "extra": []
    },
-   "n": 25
+   "n": 24
   },
   {
    "ts": "2026-12-31",
@@ -714,7 +1166,7 @@
     ],
     "extra": []
    },
-   "n": 24
+   "n": 23
   },
   {
    "ts": "2026-12-31",
@@ -974,7 +1426,7 @@
     ],
     "extra": []
    },
-   "n": 23
+   "n": 22
   },
   {
    "ts": "2026-12-31",
@@ -1222,7 +1674,7 @@
     ],
     "extra": []
    },
-   "n": 22
+   "n": 21
   },
   {
    "ts": "2026-12-31",
@@ -1461,7 +1913,7 @@
     ],
     "extra": []
    },
-   "n": 21
+   "n": 20
   },
   {
    "ts": "2026-12-30",
@@ -1709,7 +2161,7 @@
     ],
     "extra": []
    },
-   "n": 20
+   "n": 19
   },
   {
    "ts": "2026-12-30",
@@ -1937,7 +2389,7 @@
     ],
     "extra": []
    },
-   "n": 19
+   "n": 18
   },
   {
    "ts": "2026-12-30",
@@ -2153,7 +2605,7 @@
     ],
     "extra": []
    },
-   "n": 18
+   "n": 17
   },
   {
    "ts": "2026-12-30",
@@ -2382,7 +2834,7 @@
     ],
     "extra": []
    },
-   "n": 17
+   "n": 16
   },
   {
    "ts": "2026-12-30",
@@ -2611,7 +3063,7 @@
     ],
     "extra": []
    },
-   "n": 16
+   "n": 15
   },
   {
    "ts": "2026-12-30",
@@ -2840,7 +3292,7 @@
     ],
     "extra": []
    },
-   "n": 15
+   "n": 14
   },
   {
    "ts": "2026-12-30",
@@ -3092,7 +3544,7 @@
     ],
     "extra": []
    },
-   "n": 14
+   "n": 13
   },
   {
    "ts": "2026-12-29",
@@ -3328,7 +3780,7 @@
     ],
     "extra": []
    },
-   "n": 13
+   "n": 12
   },
   {
    "ts": "2026-12-29",
@@ -3545,7 +3997,7 @@
     ],
     "extra": []
    },
-   "n": 12
+   "n": 11
   },
   {
    "ts": "2026-12-29",
@@ -3786,7 +4238,7 @@
     ],
     "extra": []
    },
-   "n": 11
+   "n": 10
   },
   {
    "ts": "2026-12-29",
@@ -4033,7 +4485,7 @@
     ],
     "extra": []
    },
-   "n": 10
+   "n": 9
   },
   {
    "ts": "2026-12-29",
@@ -4286,7 +4738,7 @@
     ],
     "extra": []
    },
-   "n": 9
+   "n": 8
   },
   {
    "ts": "2026-12-29",
@@ -4545,7 +4997,7 @@
     ],
     "extra": []
    },
-   "n": 8
+   "n": 7
   },
   {
    "ts": "2026-12-28",
@@ -4804,7 +5256,7 @@
     ],
     "extra": []
    },
-   "n": 7
+   "n": 6
   },
   {
    "ts": "2026-12-28",
@@ -5057,7 +5509,7 @@
     ],
     "extra": []
    },
-   "n": 6
+   "n": 5
   },
   {
    "ts": "2026-12-28",
@@ -5323,7 +5775,7 @@
     ],
     "extra": []
    },
-   "n": 5
+   "n": 4
   },
   {
    "ts": "2026-12-28",
@@ -5532,7 +5984,7 @@
     ],
     "extra": []
    },
-   "n": 4
+   "n": 3
   },
   {
    "ts": "2026-12-28",
@@ -5755,7 +6207,7 @@
     ],
     "extra": []
    },
-   "n": 3
+   "n": 2
   },
   {
    "ts": "2026-12-28",
@@ -5979,243 +6431,8 @@
     ],
     "extra": []
    },
-   "n": 2
-  },
-  {
-   "ts": "2026-12-25",
-   "day": "Nno=44824",
-   "track": "news",
-   "theme": "비자 서류 주의",
-   "title": "위조 안 한 ‘진짜 잔고증명서’도 유죄…체류자격 상실까지 [양원준 변호사의 리걸 비나]",
-   "u": "https://www.insidevina.com/news/articleView.html?idxno=44824",
-   "cat": "일자리",
-   "intro": "편법으로 잔고증명서를 제출하면 유죄입니다. 비자가 취소되어 강제 퇴거될 수 있습니다.",
-   "words": [
-    {
-     "vi": "giấy tờ",
-     "ko": "서류",
-     "kr_read": "저이 떠",
-     "emoji": "📄",
-     "en": "a stack of paper documents",
-     "tones": [
-      {
-       "syl": "giấy",
-       "name": "sắc",
-       "ko": "짧게 올라감",
-       "shape": "／"
-      },
-      {
-       "syl": "tờ",
-       "name": "huyền",
-       "ko": "낮게 내려감",
-       "shape": "＼"
-      }
-     ],
-     "img": "n-giay-to.webp"
-    },
-    {
-     "vi": "ngân hàng",
-     "ko": "은행",
-     "kr_read": "응언 항",
-     "emoji": "🏦",
-     "en": "a bank building",
-     "tones": [
-      {
-       "syl": "ngân",
-       "name": "ngang",
-       "ko": "평평하게 그대로",
-       "shape": "—"
-      },
-      {
-       "syl": "hàng",
-       "name": "huyền",
-       "ko": "낮게 내려감",
-       "shape": "＼"
-      }
-     ],
-     "img": "n-ngan-hang.webp"
-    },
-    {
-     "vi": "tiền",
-     "ko": "돈",
-     "kr_read": "띠엔",
-     "emoji": "💵",
-     "en": "paper money",
-     "tones": [
-      {
-       "syl": "tiền",
-       "name": "huyền",
-       "ko": "낮게 내려감",
-       "shape": "＼"
-      }
-     ],
-     "img": "n-tien.webp"
-    },
-    {
-     "vi": "visa",
-     "ko": "비자",
-     "kr_read": "비 싸",
-     "emoji": "🛂",
-     "en": "a stamp on a passport",
-     "tones": [
-      {
-       "syl": "visa",
-       "name": "ngang",
-       "ko": "평평하게 그대로",
-       "shape": "—"
-      }
-     ],
-     "img": "n-visa.webp"
-    },
-    {
-     "vi": "bố mẹ",
-     "ko": "부모님",
-     "kr_read": "보 매",
-     "emoji": "👨‍👩‍👧",
-     "en": "parents standing together",
-     "tones": [
-      {
-       "syl": "bố",
-       "name": "sắc",
-       "ko": "짧게 올라감",
-       "shape": "／"
-      },
-      {
-       "syl": "mẹ",
-       "name": "nặng",
-       "ko": "짧고 무겁게",
-       "shape": "↓"
-      }
-     ],
-     "img": "n-bo-me.webp"
-    },
-    {
-     "vi": "thật",
-     "ko": "진짜",
-     "kr_read": "텃",
-     "emoji": "",
-     "en": "",
-     "tones": [
-      {
-       "syl": "thật",
-       "name": "nặng",
-       "ko": "짧고 무겁게",
-       "shape": "↓"
-      }
-     ]
-    }
-   ],
-   "dialog": {
-    "title": "비자 서류 주의",
-    "emoji": "📰",
-    "lines": [
-     {
-      "vi": "Bạn đã nộp giấy tờ visa chưa?",
-      "ko": "비자 서류 제출했어요?",
-      "kr_read": "반 다 놉 저이 떠 비 싸 쯔어",
-      "who": "A",
-      "tones": [
-       {
-        "syl": "Bạn",
-        "name": "nặng",
-        "ko": "짧고 무겁게",
-        "shape": "↓"
-       },
-       {
-        "syl": "đã",
-        "name": "ngã",
-        "ko": "끊었다 올림",
-        "shape": "∿"
-       },
-       {
-        "syl": "nộp",
-        "name": "nặng",
-        "ko": "짧고 무겁게",
-        "shape": "↓"
-       },
-       {
-        "syl": "giấy",
-        "name": "sắc",
-        "ko": "짧게 올라감",
-        "shape": "／"
-       },
-       {
-        "syl": "tờ",
-        "name": "huyền",
-        "ko": "낮게 내려감",
-        "shape": "＼"
-       },
-       {
-        "syl": "visa",
-        "name": "ngang",
-        "ko": "평평하게 그대로",
-        "shape": "—"
-       },
-       {
-        "syl": "chưa?",
-        "name": "ngang",
-        "ko": "평평하게 그대로",
-        "shape": "—"
-       }
-      ],
-      "gloss": []
-     },
-     {
-      "vi": "Tôi nộp rồi, là giấy tờ thật.",
-      "ko": "제출했어요, 진짜 서류예요.",
-      "kr_read": "또이 놉 조이 라 저이 떠 텃",
-      "who": "B",
-      "tones": [
-       {
-        "syl": "Tôi",
-        "name": "ngang",
-        "ko": "평평하게 그대로",
-        "shape": "—"
-       },
-       {
-        "syl": "nộp",
-        "name": "nặng",
-        "ko": "짧고 무겁게",
-        "shape": "↓"
-       },
-       {
-        "syl": "rồi,",
-        "name": "huyền",
-        "ko": "낮게 내려감",
-        "shape": "＼"
-       },
-       {
-        "syl": "là",
-        "name": "huyền",
-        "ko": "낮게 내려감",
-        "shape": "＼"
-       },
-       {
-        "syl": "giấy",
-        "name": "sắc",
-        "ko": "짧게 올라감",
-        "shape": "／"
-       },
-       {
-        "syl": "tờ",
-        "name": "huyền",
-        "ko": "낮게 내려감",
-        "shape": "＼"
-       },
-       {
-        "syl": "thật.",
-        "name": "nặng",
-        "ko": "짧고 무겁게",
-        "shape": "↓"
-       }
-      ],
-      "gloss": []
-     }
-    ],
-    "extra": []
-   },
    "n": 1
   }
  ],
- "updated": "2027-01-01 11:15"
+ "updated": "2027-01-02 04:04"
 }
